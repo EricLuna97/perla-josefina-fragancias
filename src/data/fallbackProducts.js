@@ -32,7 +32,7 @@ export const FALLBACK_CATEGORIES = [
   }
 ];
 
-// Datos locales de respaldo con el catálogo completo oficial de Josefina Fragancias Naturales (104 productos)
+// Datos locales de respaldo con el catálogo completo oficial de Josefina Fragancias Naturales (118 productos)
 export const FALLBACK_PRODUCTS = [
   {
     "id": "prod-local-1",
@@ -762,9 +762,9 @@ export const FALLBACK_PRODUCTS = [
   },
   {
     "id": "prod-local-67",
-    "name": "Sales de Baño: Jazmín, Canela, Romero y Salvia",
-    "description": "Sales reconfortantes y tonificantes. El romero y la salvia despejan el cuerpo cansado, mientras la canela y el jazmín aportan calidez vital.",
-    "image_url": "/productos/sales-de-bano-jazmin-canela-romero-y-salvia.jpg",
+    "name": "Sales de Baño: Jazmín, Caléndula, Romero y Salvia",
+    "description": "Sales reconfortantes y tonificantes. El romero y la salvia despejan el cuerpo cansado, mientras la caléndula suaviza la piel y el jazmín aporta calidez vital.",
+    "image_url": "/productos/sales-de-bano-jazmin-calendula-romero-y-salvia.jpg",
     "category_id": "859b21c0-4489-41ef-824d-cf2a90107095",
     "categories": {
       "name": "Sales de Baño"
@@ -1062,6 +1062,270 @@ export const FALLBACK_PRODUCTS = [
     "name": "Serum Capilar Reparador de Puntas",
     "description": "Óleo vegetal puro enriquecido con Rosa Mosqueta y Almendras. Sella cutículas abiertas, controla el frizz y protege el cabello del viento y la sequedad.",
     "image_url": "/productos/serum-capilar-reparador-de-puntas.jpg",
+    "category_id": "999ad3bf-376e-406c-943b-2902348e9e08",
+    "categories": {
+      "name": "Cuidado Capilar"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-95",
+    "name": "Crema para Pie Diabético",
+    "description": "Preparado con plantas específicas para aliviar la sequedad, grietas y descamación de la piel. Nutre en profundidad y ayuda a activar la microcirculación periférica.",
+    "image_url": "/productos/crema-para-pie-diabetico.jpg",
+    "category_id": "5238e833-b473-4393-a902-ed3321b9df96",
+    "categories": {
+      "name": "Cremas Corporales y Bálsamos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-96",
+    "name": "Crema para Drenaje Linfático",
+    "description": "Fórmula botánica detox que acompaña el sistema linfático. Ayuda a reducir hinchazón, retención de líquidos y pesadez mediante masajes suaves ascendentes.",
+    "image_url": "/productos/crema-para-drenaje-linfatico.jpg",
+    "category_id": "5238e833-b473-4393-a902-ed3321b9df96",
+    "categories": {
+      "name": "Cremas Corporales y Bálsamos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-97",
+    "name": "Crema para Dishidrosis",
+    "description": "Emulsión calmante y regeneradora formulada para ayudar a controlar la descamación, irritación y picazón en manos y pies. Aplicar suavemente hasta su absorción.",
+    "image_url": "/productos/crema-para-dishidrosis.jpg",
+    "category_id": "5238e833-b473-4393-a902-ed3321b9df96",
+    "categories": {
+      "name": "Cremas Corporales y Bálsamos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-98",
+    "name": "Crema de Hipérico, Consuelda, Alcanfor y Cannabis",
+    "description": "Fórmula magistral de cuatro principios activos combinados. Relajante, desinflamante y analgésica profunda para dolores articulares, musculares y contracturas severas.",
+    "image_url": "/productos/crema-de-hiperico-consuelda-alcanfor-y-cannabis.jpg",
+    "category_id": "5238e833-b473-4393-a902-ed3321b9df96",
+    "categories": {
+      "name": "Cremas Corporales y Bálsamos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-99",
+    "name": "Crema de Árnica y Clavo de Olor",
+    "description": "Pomada de potente acción analgésica y antiinflamatoria. Calma dolores musculares y articulares, relaja zonas sobrecargadas y acompaña la recuperación de golpes y torceduras.",
+    "image_url": "/productos/crema-de-arnica-y-clavo-de-olor.jpg",
+    "category_id": "5238e833-b473-4393-a902-ed3321b9df96",
+    "categories": {
+      "name": "Cremas Corporales y Bálsamos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-100",
+    "name": "Crema de Lavanda",
+    "description": "Crema artesanal de lavanda andina para masajes terapéuticos. Relaja la tensión corporal, suaviza y calma la piel sensible y favorece el descanso.",
+    "image_url": "/productos/crema-de-lavanda.jpg",
+    "category_id": "5238e833-b473-4393-a902-ed3321b9df96",
+    "categories": {
+      "name": "Cremas Corporales y Bálsamos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-101",
+    "name": "Crema Hidratante Nutritiva Humectante",
+    "description": "Emulsión natural de uso diurno, nocturno y post-solar. Aporta hidratación duradera, elasticidad y nutrición suave para todo tipo de pieles.",
+    "image_url": "/productos/crema-hidratante-nutritiva-humectante.jpg",
+    "category_id": "5238e833-b473-4393-a902-ed3321b9df96",
+    "categories": {
+      "name": "Cremas Corporales y Bálsamos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-102",
+    "name": "Crema de Jarilla",
+    "description": "Elaborada con jarilla nativa de la estepa andina. Acción antiinflamatoria, antifúngica y descongestiva para masajes articulares y cuidado dérmico.",
+    "image_url": "/productos/crema-de-jarilla.jpg",
+    "category_id": "5238e833-b473-4393-a902-ed3321b9df96",
+    "categories": {
+      "name": "Cremas Corporales y Bálsamos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-103",
+    "name": "Crema para Tatuajes",
+    "description": "Bálsamo natural cicatrizante y protector especialmente formulado para hidratar, calmar y favorecer la correcta regeneración de la piel recién tatuada.",
+    "image_url": "/productos/crema-para-tatuajes.jpg",
+    "category_id": "5238e833-b473-4393-a902-ed3321b9df96",
+    "categories": {
+      "name": "Cremas Corporales y Bálsamos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-104",
+    "name": "Aceite Bebible de Gordolobo",
+    "description": "Macerado puro de gordolobo patagónico. Tradicionalmente utilizado como balsámico y expectorante natural para suavizar las vías respiratorias y calmar la tos.",
+    "image_url": "/productos/aceite-bebible-de-gordolobo.jpg",
+    "category_id": "9e5df32b-0f1c-401a-a5b6-61550583e120",
+    "categories": {
+      "name": "Aceites Terapéuticos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-105",
+    "name": "Aceite para Masajes de Árnica",
+    "description": "Óleo herbal antiinflamatorio ideal para masajes deportivos y terapéuticos. Ayuda a aliviar golpes, hematomas, sobrecargas musculares y torceduras.",
+    "image_url": "/productos/aceite-para-masajes-arnica.jpg",
+    "category_id": "9e5df32b-0f1c-401a-a5b6-61550583e120",
+    "categories": {
+      "name": "Aceites Terapéuticos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-106",
+    "name": "Aceite de Jarilla",
+    "description": "Extracto oleoso de jarilla patagónica con propiedades antiinflamatorias y antioxidantes. Recomendado para fricciones en dolores reumáticos, musculares y cuidado de la piel.",
+    "image_url": "/productos/aceite-de-jarilla.jpg",
+    "category_id": "9e5df32b-0f1c-401a-a5b6-61550583e120",
+    "categories": {
+      "name": "Aceites Terapéuticos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-107",
+    "name": "Aceite Bebible para Hígado Graso",
+    "description": "Sinergia botánica hepatoprotectora y depurativa. Acompaña la función hepática y biliar, favoreciendo la desintoxicación y la digestión de grasas de forma natural.",
+    "image_url": "/productos/aceite-bebible-para-higado-graso.jpg",
+    "category_id": "9e5df32b-0f1c-401a-a5b6-61550583e120",
+    "categories": {
+      "name": "Aceites Terapéuticos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-108",
+    "name": "Aceite Bebible para Tiroides",
+    "description": "Fitopreparado natural en gotero formulado con hierbas seleccionadas como acompañamiento equilibrador para el bienestar endocrino y metabólico.",
+    "image_url": "/productos/aceite-bebible-para-tiroides.jpg",
+    "category_id": "9e5df32b-0f1c-401a-a5b6-61550583e120",
+    "categories": {
+      "name": "Aceites Terapéuticos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-109",
+    "name": "Aceite de Lavanda",
+    "description": "Maceración pura de flores de lavanda cordillerana. Calmante, armonizador y suavizante; ideal para masajes relajantes, descanso nocturno y alivio de tensiones.",
+    "image_url": "/productos/aceite-de-lavanda.jpg",
+    "category_id": "9e5df32b-0f1c-401a-a5b6-61550583e120",
+    "categories": {
+      "name": "Aceites Terapéuticos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-110",
+    "name": "Aceite Bebible de Romero",
+    "description": "Extracto oleoso estimulante, antioxidante y digestivo. Aporta vitalidad, favorece la circulación, la concentración mental y el bienestar digestivo.",
+    "image_url": "/productos/aceite-bebible-de-romero.jpg",
+    "category_id": "9e5df32b-0f1c-401a-a5b6-61550583e120",
+    "categories": {
+      "name": "Aceites Terapéuticos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-111",
+    "name": "Aceite de Hipérico, Consuelda y Alcanfor",
+    "description": "Combinación sinérgica regeneradora y descontracturante para masajes localizados. Alivia tensiones musculares, golpes, esguinces y dolores articulares.",
+    "image_url": "/productos/aceite-de-hiperico-consuelda-y-alcanfor.jpg",
+    "category_id": "9e5df32b-0f1c-401a-a5b6-61550583e120",
+    "categories": {
+      "name": "Aceites Terapéuticos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-112",
+    "name": "Aceite Bebible de Hinojo y Ortiga",
+    "description": "Fórmula dual digestiva y remineralizante. Une la acción carminativa del hinojo con el poder depurativo y vigorizante de la ortiga silvestre.",
+    "image_url": "/productos/aceite-bebible-de-hinojo-y-ortiga.jpg",
+    "category_id": "9e5df32b-0f1c-401a-a5b6-61550583e120",
+    "categories": {
+      "name": "Aceites Terapéuticos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-113",
+    "name": "Aceite de Clavo de Olor (Masajes o Bebible)",
+    "description": "Óleo concentrado rico en eugenol natural de gran poder analgésico y antiséptico. Apto tanto para masajes descontracturantes como para uso interno en gotas.",
+    "image_url": "/productos/aceite-de-clavo-de-olor.jpg",
+    "category_id": "9e5df32b-0f1c-401a-a5b6-61550583e120",
+    "categories": {
+      "name": "Aceites Terapéuticos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-114",
+    "name": "Aceite para Estrías",
+    "description": "Mezcla nutritiva de aceites vegetales puros ricos en ácidos grasos esenciales. Mejora la elasticidad cutánea, previene y ayuda a atenuar estrías y marcas.",
+    "image_url": "/productos/aceite-para-estrias.jpg",
+    "category_id": "9e5df32b-0f1c-401a-a5b6-61550583e120",
+    "categories": {
+      "name": "Aceites Terapéuticos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-115",
+    "name": "Aceite para Masajes de Cannabis",
+    "description": "Presentación corporal para masajes descontracturantes y relajantes. Alivia tensiones musculares profundas, rigidez lumbar y molestias articulares.",
+    "image_url": "/productos/aceite-para-masajes-cannabis.jpg",
+    "category_id": "9e5df32b-0f1c-401a-a5b6-61550583e120",
+    "categories": {
+      "name": "Aceites Terapéuticos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-116",
+    "name": "Tintura Madre de Espino Amarillo",
+    "description": "Extracto hidroalcohólico regenerador y antioxidante rico en vitaminas y ácidos grasos. Nutre el organismo, fortalece defensas y acompaña el cuidado de piel y mucosas.",
+    "image_url": "/productos/tintura-madre-de-espino-amarillo.jpg",
+    "category_id": "5fcfa6d7-4f51-4b3f-921c-6fe48ee094be",
+    "categories": {
+      "name": "Tinturas Madre"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-117",
+    "name": "Tintura Madre de Lúpulo",
+    "description": "Extracto natural de flores de lúpulo de la Comarca Andina. Reconocido por su efecto relajante frente al estrés, la ansiedad y el insomnio.",
+    "image_url": "/productos/tintura-madre-de-lupulo.jpg",
+    "category_id": "5fcfa6d7-4f51-4b3f-921c-6fe48ee094be",
+    "categories": {
+      "name": "Tinturas Madre"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-118",
+    "name": "Máscara Capilar B&B",
+    "description": "Tratamiento intensivo natural de nutrición y reparación capilar. Devuelve suavidad, brillo y vitalidad al cabello seco, dañado o expuesto al clima patagónico.",
+    "image_url": "/productos/mascara-capilar-bb.jpg",
     "category_id": "999ad3bf-376e-406c-943b-2902348e9e08",
     "categories": {
       "name": "Cuidado Capilar"
