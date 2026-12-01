@@ -32,7 +32,7 @@ export const FALLBACK_CATEGORIES = [
   }
 ];
 
-// Datos locales de respaldo con el catálogo completo oficial de Josefina Fragancias Naturales (118 productos)
+// Datos locales de respaldo con el catálogo completo oficial de Josefina Fragancias Naturales (115 productos)
 export const FALLBACK_PRODUCTS = [
   {
     "id": "prod-local-1",
@@ -299,17 +299,6 @@ export const FALLBACK_PRODUCTS = [
     "is_available": true
   },
   {
-    "id": "prod-local-25",
-    "name": "Bálsamo Labial de Caléndula y Cera Pura",
-    "description": "Nutrición y protección inmediata para labios resecos o paspados por el viento andino. Elaborado con cera pura de abejas y caléndula.",
-    "image_url": "/productos/balsamo-labial-de-calendula-y-cera-pura.jpg",
-    "category_id": "5238e833-b473-4393-a902-ed3321b9df96",
-    "categories": {
-      "name": "Cremas Corporales y Bálsamos"
-    },
-    "is_available": true
-  },
-  {
     "id": "prod-local-26",
     "name": "Aceite Bebible de Ortiga",
     "description": "Maceración pura rica en hierro orgánico, clorofila y minerales esenciales. Remineralizante para combatir anemia, fatiga y purificar la sangre. Apto uso interno.",
@@ -479,17 +468,6 @@ export const FALLBACK_PRODUCTS = [
     "name": "Aceite de Orégano",
     "description": "Concentrado botánico de carvacrol. Antimicrobiano natural, combate levaduras y parásitos, estimula el sistema inmunológico y depura el organismo.",
     "image_url": "/productos/aceite-de-oregano.jpg",
-    "category_id": "9e5df32b-0f1c-401a-a5b6-61550583e120",
-    "categories": {
-      "name": "Aceites Terapéuticos"
-    },
-    "is_available": true
-  },
-  {
-    "id": "prod-local-42",
-    "name": "Aceite de Alcanfor",
-    "description": "Aceite para masajes estimulantes y circulatorios. Reactiva zonas entumecidas por el frío, alivia fatiga muscular y despeja tensiones corporales.",
-    "image_url": "/productos/aceite-de-alcanfor.jpg",
     "category_id": "9e5df32b-0f1c-401a-a5b6-61550583e120",
     "categories": {
       "name": "Aceites Terapéuticos"
@@ -673,17 +651,6 @@ export const FALLBACK_PRODUCTS = [
     "is_available": true
   },
   {
-    "id": "prod-local-59",
-    "name": "Tintura Madre de Cúrcuma",
-    "description": "Extracto hidroalcohólico concentrado de cúrcuma pura. Hepatoprotectora, antiinflamatoria articular y protectora de la salud cardiovascular.",
-    "image_url": "/productos/tintura-madre-de-curcuma.jpg",
-    "category_id": "5fcfa6d7-4f51-4b3f-921c-6fe48ee094be",
-    "categories": {
-      "name": "Tinturas Madre"
-    },
-    "is_available": true
-  },
-  {
     "id": "prod-local-60",
     "name": "Tintura Madre Rescate",
     "description": "Gotas de serenidad inmediata ante situaciones de angustia, susto, pánico o nerviosismo agudo. Restablece la paz mental y la estabilidad emocional.",
@@ -710,28 +677,6 @@ export const FALLBACK_PRODUCTS = [
     "name": "Tintura Madre de Jarilla",
     "description": "Arbusto sagrado de la estepa andina. Potente depurativo orgánico, alivia afecciones respiratorias, reumatismo y purifica el torrente sanguíneo.",
     "image_url": "/productos/tintura-madre-de-jarilla.jpg",
-    "category_id": "5fcfa6d7-4f51-4b3f-921c-6fe48ee094be",
-    "categories": {
-      "name": "Tinturas Madre"
-    },
-    "is_available": true
-  },
-  {
-    "id": "prod-local-63",
-    "name": "Tintura Madre de Llantén",
-    "description": "Elaborada con hojas frescas de llantén patagónico. Descongestiva y suavizante de vías respiratorias, calma la tos seca y cicatriza mucosas.",
-    "image_url": "/productos/tintura-madre-de-llanten.jpg",
-    "category_id": "5fcfa6d7-4f51-4b3f-921c-6fe48ee094be",
-    "categories": {
-      "name": "Tinturas Madre"
-    },
-    "is_available": true
-  },
-  {
-    "id": "prod-local-64",
-    "name": "Tintura Madre de Melisa",
-    "description": "Melisa cordillerana sedante suave y antiespasmódica. Alivia la irritabilidad nerviosa, palpitaciones por estrés y garantiza un descanso reparador.",
-    "image_url": "/productos/tintura-madre-de-melisa.jpg",
     "category_id": "5fcfa6d7-4f51-4b3f-921c-6fe48ee094be",
     "categories": {
       "name": "Tinturas Madre"
@@ -787,6 +732,39 @@ export const FALLBACK_PRODUCTS = [
     "name": "Sales de Baño: Lavanda, Hipérico y Canela",
     "description": "Especialmente formuladas para aliviar dolores musculares y lumbares. Descontracturan la musculatura y disipan el cansancio tras un día agitado.",
     "image_url": "/productos/sales-de-bano-lavanda-hiperico-y-canela.jpg",
+    "category_id": "859b21c0-4489-41ef-824d-cf2a90107095",
+    "categories": {
+      "name": "Sales de Baño"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-119",
+    "name": "Sales de Baño Frasco Grande — Edición Navideña",
+    "description": "Presentación especial de regalo en bolsita de organza blanca lista para obsequiar. Frasco de vidrio con tapa dorada disponible en nuestras variedades artesanales de sales minerales patagónicas.",
+    "image_url": "/productos/sales-de-bano-edicion-navidena-frasco-grande.jpg",
+    "category_id": "859b21c0-4489-41ef-824d-cf2a90107095",
+    "categories": {
+      "name": "Sales de Baño"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-120",
+    "name": "Sales de Baño Tubo de Vidrio — Edición Navideña",
+    "description": "Presentación especial de regalo en bolsita de organza blanca lista para obsequiar. Tubo de vidrio decorado con detalle de strass y sello Hecho en El Bolsón, disponible en nuestras variedades de sales de baño.",
+    "image_url": "/productos/sales-de-bano-edicion-navidena-tubo-vidrio.jpg",
+    "category_id": "859b21c0-4489-41ef-824d-cf2a90107095",
+    "categories": {
+      "name": "Sales de Baño"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-121",
+    "name": "Sales de Baño Frasco Mini — Edición Navideña",
+    "description": "Presentación especial de regalo en bolsita de organza blanca lista para obsequiar. Frasco mini con tapa negra y detalle de strass, ideal como detalle navideño artesanal.",
+    "image_url": "/productos/sales-de-bano-edicion-navidena-frasco-mini.jpg",
     "category_id": "859b21c0-4489-41ef-824d-cf2a90107095",
     "categories": {
       "name": "Sales de Baño"
@@ -1051,17 +1029,6 @@ export const FALLBACK_PRODUCTS = [
     "name": "Shampoo Neutro con Hierbas Naturales",
     "description": "Fórmula artesanal enriquecida con Lavanda, Romero, Ruda, Clavo, Jengibre, Ortiga y Naranja. Limpieza profunda, nutre el cuero cabelludo y devuelve el brillo.",
     "image_url": "/productos/shampoo-neutro-con-hierbas-naturales.jpg",
-    "category_id": "999ad3bf-376e-406c-943b-2902348e9e08",
-    "categories": {
-      "name": "Cuidado Capilar"
-    },
-    "is_available": true
-  },
-  {
-    "id": "prod-local-94",
-    "name": "Serum Capilar Reparador de Puntas",
-    "description": "Óleo vegetal puro enriquecido con Rosa Mosqueta y Almendras. Sella cutículas abiertas, controla el frizz y protege el cabello del viento y la sequedad.",
-    "image_url": "/productos/serum-capilar-reparador-de-puntas.jpg",
     "category_id": "999ad3bf-376e-406c-943b-2902348e9e08",
     "categories": {
       "name": "Cuidado Capilar"
