@@ -751,9 +751,9 @@ export const FALLBACK_PRODUCTS = [
   },
   {
     "id": "prod-local-120",
-    "name": "Sales de Baño Tubo de Vidrio — Edición Navideña",
-    "description": "Presentación especial de regalo en bolsita de organza blanca lista para obsequiar. Tubo de vidrio decorado con detalle de strass y sello Hecho en El Bolsón, disponible en nuestras variedades de sales de baño.",
-    "image_url": "/productos/sales-de-bano-edicion-navidena-tubo-vidrio.jpg",
+    "name": "Sales de Baño Tubo de Plástico — Edición Navideña",
+    "description": "Presentación especial de regalo en bolsita de organza blanca lista para obsequiar. Tubo de plástico decorado con detalle de strass y sello Hecho en El Bolsón, disponible en nuestras variedades de sales de baño.",
+    "image_url": "/productos/sales-de-bano-edicion-navidena-tubo-plastico.jpg",
     "category_id": "859b21c0-4489-41ef-824d-cf2a90107095",
     "categories": {
       "name": "Sales de Baño"
@@ -938,8 +938,8 @@ export const FALLBACK_PRODUCTS = [
   },
   {
     "id": "prod-local-85",
-    "name": "Fragancia Ambiental Sándalo Oriental",
-    "description": "Madera sagrada aromática de notas cálidas y profundas. Fomenta la concentración, la meditación y el recogimiento espiritual.",
+    "name": "Fragancia Ambiental Sándalo Oriental (Maderas)",
+    "description": "Fragancia de Sándalo (etiquetada como Maderas). Madera sagrada aromática de notas cálidas y profundas. Fomenta la concentración, la meditación y el recogimiento espiritual.",
     "image_url": "/productos/fragancia-ambiental-sandalo-oriental.jpg",
     "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
     "categories": {
