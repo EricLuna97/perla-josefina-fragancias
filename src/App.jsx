@@ -5,6 +5,7 @@ import { MessageCircle, Search, Loader2, RotateCcw, AlertCircle, ArrowUp } from 
 import Hero from './components/Hero';
 import ProductDetailModal from './components/ProductDetailModal';
 import { FALLBACK_PRODUCTS, FALLBACK_CATEGORIES } from './data/fallbackProducts';
+import { getVersionedImageUrl } from './lib/imageUrl';
 
 export default function App() {
   const [categories, setCategories] = useState([]);
@@ -294,7 +295,7 @@ export default function App() {
                 <div className="aspect-square w-full bg-rose-50/50 relative overflow-hidden">
                   {prod.image_url ? (
                     <img
-                      src={prod.image_url}
+                      src={getVersionedImageUrl(prod.image_url)}
                       alt={prod.name}
                       className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                       loading="lazy"

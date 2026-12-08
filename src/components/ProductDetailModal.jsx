@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { X, MessageCircle, Sparkles, Flower2 } from 'lucide-react';
+import { getVersionedImageUrl } from '../lib/imageUrl';
 
 export default function ProductDetailModal({ product, onClose, whatsappNumber }) {
   useEffect(() => {
@@ -59,7 +60,7 @@ export default function ProductDetailModal({ product, onClose, whatsappNumber })
           <div className="w-full bg-stone-100 relative aspect-4/3 sm:aspect-16/10 flex items-center justify-center overflow-hidden">
             {product.image_url ? (
               <img
-                src={product.image_url}
+                src={getVersionedImageUrl(product.image_url)}
                 alt={product.name}
                 className="w-full h-full object-cover object-center"
               />
