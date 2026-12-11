@@ -32,7 +32,7 @@ export const FALLBACK_CATEGORIES = [
   }
 ];
 
-// Datos locales de respaldo con el catálogo completo oficial de Josefina Fragancias Naturales (115 productos)
+// Datos locales de respaldo con el catálogo completo oficial de Josefina Fragancias Naturales (111 productos)
 export const FALLBACK_PRODUCTS = [
   {
     "id": "prod-local-1",
@@ -138,28 +138,6 @@ export const FALLBACK_PRODUCTS = [
     "name": "Crema de Cúrcuma",
     "description": "Potente antioxidante y antiinflamatorio natural. Alivia inflamaciones articulares localizadas y protege la piel contra el envejecimiento prematuro.",
     "image_url": "/productos/crema-de-curcuma.jpg",
-    "category_id": "5238e833-b473-4393-a902-ed3321b9df96",
-    "categories": {
-      "name": "Cremas Corporales y Bálsamos"
-    },
-    "is_available": true
-  },
-  {
-    "id": "prod-local-11",
-    "name": "Crema de Orégano",
-    "description": "Antifúngica y antibacteriana natural. Indicada para combatir micosis dérmicas, pie de atleta, sarpullidos y pruritos con acción descongestiva.",
-    "image_url": "/productos/crema-de-oregano.jpg",
-    "category_id": "5238e833-b473-4393-a902-ed3321b9df96",
-    "categories": {
-      "name": "Cremas Corporales y Bálsamos"
-    },
-    "is_available": true
-  },
-  {
-    "id": "prod-local-12",
-    "name": "Crema de Alcanfor",
-    "description": "Refrescante y estimulante. Alivia la sensación de fatiga muscular extrema, reactiva el flujo sanguíneo y despeja zonas de sobrecarga tensional.",
-    "image_url": "/productos/crema-de-alcanfor.jpg",
     "category_id": "5238e833-b473-4393-a902-ed3321b9df96",
     "categories": {
       "name": "Cremas Corporales y Bálsamos"
@@ -508,17 +486,6 @@ export const FALLBACK_PRODUCTS = [
     "is_available": true
   },
   {
-    "id": "prod-local-46",
-    "name": "Aceite para Masajes Intensivo 5 Hierbas",
-    "description": "Presentación especial para masajistas y terapeutas. Combinación de Hipérico, Consuelda, Alcanfor, Cannabis y Clavo para sesiones descontracturantes.",
-    "image_url": "/productos/aceite-para-masajes-intensivo-5-hierbas.jpg",
-    "category_id": "9e5df32b-0f1c-401a-a5b6-61550583e120",
-    "categories": {
-      "name": "Aceites Terapéuticos"
-    },
-    "is_available": true
-  },
-  {
     "id": "prod-local-47",
     "name": "Aceite para Masajes Drenaje Linfático",
     "description": "Mezcla oleosa activadora de la circulación de retorno. Facilita las maniobras de drenaje linfático manual y ayuda a descongestionar piernas hinchadas.",
@@ -578,17 +545,6 @@ export const FALLBACK_PRODUCTS = [
     "name": "Tintura Madre de Ortiga",
     "description": "Extracto concentrado silvestre rico en hierro y oligoelementos. Indicado para decaimiento físico, caída del cabello, anemias estacionales y purificación.",
     "image_url": "/productos/tintura-madre-de-ortiga.jpg",
-    "category_id": "5fcfa6d7-4f51-4b3f-921c-6fe48ee094be",
-    "categories": {
-      "name": "Tinturas Madre"
-    },
-    "is_available": true
-  },
-  {
-    "id": "prod-local-53",
-    "name": "Tintura Madre de Caléndula",
-    "description": "Reguladora y protectora interna. Posee notables efectos antiinflamatorios digestivos, ayuda a regular el ciclo femenino y estimula las defensas orgánicas.",
-    "image_url": "/productos/tintura-madre-de-calendula.jpg",
     "category_id": "5fcfa6d7-4f51-4b3f-921c-6fe48ee094be",
     "categories": {
       "name": "Tinturas Madre"

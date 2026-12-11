@@ -1,5 +1,5 @@
 -- ==============================================================================
--- CATÁLOGO COMPLETO JOSEFINA FRAGANCIAS NATURALES (115 PRODUCTOS)
+-- CATÁLOGO COMPLETO JOSEFINA FRAGANCIAS NATURALES (111 PRODUCTOS)
 -- ==============================================================================
 -- Ejecutar en Supabase Dashboard > SQL Editor > Run
 -- Mapea directamente a los UUIDs existentes de las categorías en producción.
@@ -8,7 +8,7 @@
 -- 1. Eliminar productos previos para evitar duplicaciones
 DELETE FROM public.products;
 
--- 2. Insertar los 115 productos oficiales desduplicados con sus imágenes
+-- 2. Insertar los 111 productos oficiales desduplicados con sus imágenes
 INSERT INTO public.products (category_id, name, description, image_url, is_available)
 VALUES
   ('5238e833-b473-4393-a902-ed3321b9df96', 'Crema de Caléndula', 'Bálsamo calmante y regenerador elaborado con flores de caléndula y cera pura de abejas. Alivia paspaduras, dermatitis, eczemas y pieles sensibles o irritadas.', '/productos/crema-de-calendula.jpg', true),
@@ -21,8 +21,6 @@ VALUES
   ('5238e833-b473-4393-a902-ed3321b9df96', 'Crema de Pañil', 'Arbusto medicinal patagónico con alta capacidad cicatrizante. Recomendada para úlceras dérmicas, grietas, heridas de difícil curación y afecciones cutáneas.', '/productos/crema-de-panil.jpg', true),
   ('5238e833-b473-4393-a902-ed3321b9df96', 'Crema de Enebro', 'Pomada calorífica y descontracturante. Con bayas de enebro andino, ideal para masajes previos a la actividad física o para disipar rigidez tensional.', '/productos/crema-de-enebro.jpg', true),
   ('5238e833-b473-4393-a902-ed3321b9df96', 'Crema de Cúrcuma', 'Potente antioxidante y antiinflamatorio natural. Alivia inflamaciones articulares localizadas y protege la piel contra el envejecimiento prematuro.', '/productos/crema-de-curcuma.jpg', true),
-  ('5238e833-b473-4393-a902-ed3321b9df96', 'Crema de Orégano', 'Antifúngica y antibacteriana natural. Indicada para combatir micosis dérmicas, pie de atleta, sarpullidos y pruritos con acción descongestiva.', '/productos/crema-de-oregano.jpg', true),
-  ('5238e833-b473-4393-a902-ed3321b9df96', 'Crema de Alcanfor', 'Refrescante y estimulante. Alivia la sensación de fatiga muscular extrema, reactiva el flujo sanguíneo y despeja zonas de sobrecarga tensional.', '/productos/crema-de-alcanfor.jpg', true),
   ('5238e833-b473-4393-a902-ed3321b9df96', 'Crema Bálsamo Pectoral', 'Ungüento balsámico con esencias pectorales cordilleranas. Alivia resfríos, tos y congestión nasal mediante masajes suaves en pecho, cuello y espalda.', '/productos/crema-balsamo-pectoral.jpg', true),
   ('5238e833-b473-4393-a902-ed3321b9df96', 'Crema MIX 31', 'Sinergia maestra de 31 hierbas botánicas puras. Proporciona bienestar integral, relaja tensiones musculares acumuladas y refresca los sentidos.', '/productos/crema-mix-31.jpg', true),
   ('5238e833-b473-4393-a902-ed3321b9df96', 'Crema Articulaciones', 'Fórmula combinada de hierbas andinas para artrosis, rigidez matutina y dolores articulares degenerativos o producidos por el frío.', '/productos/crema-articulaciones.jpg', true),
@@ -54,14 +52,12 @@ VALUES
   ('9e5df32b-0f1c-401a-a5b6-61550583e120', 'Aceite Bálsamo Pectoral', 'Óleo para fricción pectoral con esencias descongestivas andinas. Facilita la respiración fluida y el descanso nocturno en estados gripales.', '/productos/aceite-balsamo-pectoral.jpg', true),
   ('9e5df32b-0f1c-401a-a5b6-61550583e120', 'Aceite de Árnica y Clavo de Olor', 'Fórmula de gran poder analgésico tópico. El eugenol del clavo y la helenalina del árnica calman dolores punzantes en articulaciones y tendones.', '/productos/aceite-de-arnica-y-clavo-de-olor.jpg', true),
   ('9e5df32b-0f1c-401a-a5b6-61550583e120', 'Aceite de Hipérico, Alcanfor, Consuelda y Cannabis', 'Fórmula magistral de cuatro principios activos combinados. Alivio integral de choque para dolores musculares severos, lumbagos y ciática.', '/productos/aceite-de-hiperico-alcanfor-consuelda-y-cannabis.jpg', true),
-  ('9e5df32b-0f1c-401a-a5b6-61550583e120', 'Aceite para Masajes Intensivo 5 Hierbas', 'Presentación especial para masajistas y terapeutas. Combinación de Hipérico, Consuelda, Alcanfor, Cannabis y Clavo para sesiones descontracturantes.', '/productos/aceite-para-masajes-intensivo-5-hierbas.jpg', true),
   ('9e5df32b-0f1c-401a-a5b6-61550583e120', 'Aceite para Masajes Drenaje Linfático', 'Mezcla oleosa activadora de la circulación de retorno. Facilita las maniobras de drenaje linfático manual y ayuda a descongestionar piernas hinchadas.', '/productos/aceite-para-masajes-drenaje-linfatico.jpg', true),
   ('9e5df32b-0f1c-401a-a5b6-61550583e120', 'Aceite para Masajes Pie Diabético', 'Fórmula protectora altamente humectante. Diseñada para reactivar la microcirculación periférica, prevenir grietas y nutrir la piel vulnerable.', '/productos/aceite-para-masajes-pie-diabetico.jpg', true),
   ('9e5df32b-0f1c-401a-a5b6-61550583e120', 'Aceite Bebible Antiparasitario', 'Combinación tradicional de hierbas depurativas que ayudan a expulsar parásitos intestinales y desintoxicar el tracto digestivo de forma natural.', '/productos/aceite-bebible-antiparasitario.jpg', true),
   ('9e5df32b-0f1c-401a-a5b6-61550583e120', 'Aceite de Cannabis y Caléndula', 'Óleo calmante dual para masajes y aplicaciones dérmicas. Une el poder desinflamante del cannabis con la profunda reparación celular de la caléndula.', '/productos/aceite-de-cannabis-y-calendula.jpg', true),
   ('5fcfa6d7-4f51-4b3f-921c-6fe48ee094be', 'Tintura Madre de Diente de León', 'Extracto hidroalcohólico puro de Taraxacum officinale. Excelente desintoxicante hepático y renal. Tomar 20 gotas en medio vaso de agua antes de las comidas.', '/productos/tintura-madre-de-diente-de-leon.jpg', true),
   ('5fcfa6d7-4f51-4b3f-921c-6fe48ee094be', 'Tintura Madre de Ortiga', 'Extracto concentrado silvestre rico en hierro y oligoelementos. Indicado para decaimiento físico, caída del cabello, anemias estacionales y purificación.', '/productos/tintura-madre-de-ortiga.jpg', true),
-  ('5fcfa6d7-4f51-4b3f-921c-6fe48ee094be', 'Tintura Madre de Caléndula', 'Reguladora y protectora interna. Posee notables efectos antiinflamatorios digestivos, ayuda a regular el ciclo femenino y estimula las defensas orgánicas.', '/productos/tintura-madre-de-calendula.jpg', true),
   ('5fcfa6d7-4f51-4b3f-921c-6fe48ee094be', 'Tintura Madre de Consuelda', 'Concentrado botánico de alantoína para estimulación y regeneración celular. Apoya la recuperación de fisuras óseas, roturas fibrilares y ligamentos.', '/productos/tintura-madre-de-consuelda.jpg', true),
   ('5fcfa6d7-4f51-4b3f-921c-6fe48ee094be', 'Tintura Madre de Cannabis', 'Extracto herbal hidroalcohólico que modula el sistema endocannabinoide. Favorece la distensión muscular, induce al sueño y modula dolores crónicos.', '/productos/tintura-madre-de-cannabis.jpg', true),
   ('5fcfa6d7-4f51-4b3f-921c-6fe48ee094be', 'Tintura Madre de Hipérico', 'El célebre antidepresivo y equilibrador del ánimo natural. Disipa la melancolía, alivia la ansiedad y restaura la energía anímica interior.', '/productos/tintura-madre-de-hiperico.jpg', true),
