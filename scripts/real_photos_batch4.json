@@ -1,0 +1,37 @@
+[
+  {"slug":"aceite-de-cannabis-y-calendula","file":"IMG-20261214-WA0028.jpg","mode":"fit_extend","p1":0.06,"p2":0.82,"brightness":1.02},
+  {"slug":"crema-mix-31","file":"IMG-20261214-WA0029.jpg","mode":"crop_square","p1":0.42,"p2":1.0,"brightness":1.02},
+  {"slug":"tintura-madre-de-ortiga","file":"IMG-20261214-WA0030.jpg","mode":"fit_extend","p1":0.06,"p2":0.82,"brightness":1.02},
+  {"slug":"crema-de-hiperico","file":"IMG-20261214-WA0031.jpg","mode":"crop_square","p1":0.41,"p2":1.0,"brightness":1.02},
+  {"slug":"crema-de-lavanda-y-rosa","file":"IMG-20261214-WA0032.jpg","mode":"crop_square","p1":0.41,"p2":1.0,"brightness":1.02},
+  {"slug":"tintura-madre-rescate","file":"IMG-20261214-WA0033.jpg","mode":"fit_extend","p1":0.06,"p2":0.82,"brightness":1.02},
+  {"slug":"perfume-botanico-roll-on-jazmin","file":"IMG-20261214-WA0037.jpg","mode":"crop_square","p1":0.45,"p2":1.0,"brightness":1.02},
+  {"slug":"difusor-colgante-para-auto-citrico","file":"IMG-20261214-WA0040.jpg","mode":"fit_extend","p1":0.20,"p2":0.76,"brightness":1.02},
+  {"slug":"difusor-colgante-para-auto-lavanda-andina","file":"IMG-20261214-WA0050.jpg","mode":"fit_extend","p1":0.20,"p2":0.76,"brightness":1.02},
+  {"slug":"perfume-botanico-roll-on-rosa","file":"IMG-20261214-WA0052.jpg","mode":"crop_square","p1":0.45,"p2":1.0,"brightness":1.02},
+  {"slug":"perfume-botanico-roll-on-citrico","file":"IMG-20261214-WA0062.jpg","mode":"crop_square","p1":0.45,"p2":1.0,"brightness":1.02},
+
+  {"slug":"crema-de-cannabis-y-clavo-de-olor","file":"IMG-20261214-WA0034.jpg","mode":"crop_square","p1":0.43,"p2":1.0,"brightness":1.02},
+  {"slug":"balsamo-labial-roll-on","file":"IMG-20261214-WA0044.jpg","mode":"crop_square","p1":0.43,"p2":1.0,"brightness":1.02},
+
+  {"slug":"bruma-aurica-apertura-de-caminos","file":"IMG-20261214-WA0039.jpg","mode":"fit_extend","p1":0.10,"p2":0.86,"brightness":1.02},
+  {"slug":"bruma-aurica-limpieza-energetica","file":"IMG-20261214-WA0041.jpg","mode":"fit_extend","p1":0.10,"p2":0.86,"brightness":1.02},
+  {"slug":"bruma-aurica-armonizante-fisico-y-espiritual","file":"IMG-20261214-WA0043.jpg","mode":"fit_extend","p1":0.10,"p2":0.86,"brightness":1.02},
+  {"slug":"bruma-aurica-iluminacion-aurica","file":"IMG-20261214-WA0045.jpg","mode":"fit_extend","p1":0.10,"p2":0.86,"brightness":1.02},
+  {"slug":"bruma-aurica-amor-propio","file":"IMG-20261214-WA0047.jpg","mode":"fit_extend","p1":0.10,"p2":0.86,"brightness":1.02},
+  {"slug":"bruma-aurica-claridad-mental","file":"IMG-20261214-WA0049.jpg","mode":"fit_extend","p1":0.10,"p2":0.86,"brightness":1.02},
+  {"slug":"bruma-aurica-prosperidad-y-realizacion","file":"IMG-20261214-WA0066.jpg","mode":"fit_extend","p1":0.10,"p2":0.86,"brightness":1.02},
+
+  {"slug":"perfume-spray-bolsillo-maderas","file":"IMG-20261214-WA0035.jpg","mode":"fit_extend","p1":0.06,"p2":0.77,"brightness":1.02},
+  {"slug":"perfume-spray-bolsillo-rosa","file":"IMG-20261214-WA0046.jpg","mode":"fit_extend","p1":0.06,"p2":0.77,"brightness":1.02},
+  {"slug":"perfume-spray-bolsillo-lavanda","file":"IMG-20261214-WA0054.jpg","mode":"fit_extend","p1":0.06,"p2":0.77,"brightness":1.02},
+  {"slug":"perfume-spray-bolsillo-citrico","file":"IMG-20261214-WA0060.jpg","mode":"fit_extend","p1":0.06,"p2":0.77,"brightness":1.02},
+  {"slug":"perfume-spray-bolsillo-jazmin","file":"IMG-20261214-WA0064.jpg","mode":"fit_extend","p1":0.06,"p2":0.77,"brightness":1.02},
+
+  {"slug":"perfume-botanico-roll-on-lavanda","file":"IMG-20261214-WA0048.jpg","mode":"crop_square","p1":0.45,"p2":1.0,"brightness":1.02},
+  {"slug":"perfume-botanico-roll-on-maderas","file":"IMG-20261214-WA0056.jpg","mode":"crop_square","p1":0.45,"p2":1.0,"brightness":1.02},
+
+  {"slug":"difusor-colgante-para-auto-maderas","file":"IMG-20261214-WA0038.jpg","mode":"fit_extend","p1":0.20,"p2":0.76,"brightness":1.02},
+  {"slug":"difusor-colgante-para-auto-jazmin","file":"IMG-20261214-WA0042.jpg","mode":"fit_extend","p1":0.20,"p2":0.76,"brightness":1.02},
+  {"slug":"difusor-colgante-para-auto-rosa","file":"IMG-20261214-WA0058.jpg","mode":"fit_extend","p1":0.20,"p2":0.76,"brightness":1.02}
+]

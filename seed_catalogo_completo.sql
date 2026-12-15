@@ -1,5 +1,5 @@
 -- ==============================================================================
--- CATÁLOGO COMPLETO JOSEFINA FRAGANCIAS NATURALES (111 PRODUCTOS)
+-- CATÁLOGO COMPLETO JOSEFINA FRAGANCIAS NATURALES (130 PRODUCTOS)
 -- ==============================================================================
 -- Ejecutar en Supabase Dashboard > SQL Editor > Run
 -- Mapea directamente a los UUIDs existentes de las categorías en producción.
@@ -8,7 +8,7 @@
 -- 1. Eliminar productos previos para evitar duplicaciones
 DELETE FROM public.products;
 
--- 2. Insertar los 111 productos oficiales desduplicados con sus imágenes
+-- 2. Insertar los 130 productos oficiales desduplicados con sus imágenes
 INSERT INTO public.products (category_id, name, description, image_url, is_available)
 VALUES
   ('5238e833-b473-4393-a902-ed3321b9df96', 'Crema de Caléndula', 'Bálsamo calmante y regenerador elaborado con flores de caléndula y cera pura de abejas. Alivia paspaduras, dermatitis, eczemas y pieles sensibles o irritadas.', '/productos/crema-de-calendula.jpg', true),
@@ -121,6 +121,25 @@ VALUES
   ('9e5df32b-0f1c-401a-a5b6-61550583e120', 'Aceite para Masajes de Cannabis', 'Presentación corporal para masajes descontracturantes y relajantes. Alivia tensiones musculares profundas, rigidez lumbar y molestias articulares.', '/productos/aceite-para-masajes-cannabis.jpg', true),
   ('5fcfa6d7-4f51-4b3f-921c-6fe48ee094be', 'Tintura Madre de Espino Amarillo', 'Extracto hidroalcohólico regenerador y antioxidante rico en vitaminas y ácidos grasos. Nutre el organismo, fortalece defensas y acompaña el cuidado de piel y mucosas.', '/productos/tintura-madre-de-espino-amarillo.jpg', true),
   ('5fcfa6d7-4f51-4b3f-921c-6fe48ee094be', 'Tintura Madre de Lúpulo', 'Extracto natural de flores de lúpulo de la Comarca Andina. Reconocido por su efecto relajante frente al estrés, la ansiedad y el insomnio.', '/productos/tintura-madre-de-lupulo.jpg', true),
-  ('999ad3bf-376e-406c-943b-2902348e9e08', 'Máscara Capilar B&B', 'Tratamiento intensivo natural de nutrición y reparación capilar. Devuelve suavidad, brillo y vitalidad al cabello seco, dañado o expuesto al clima patagónico.', '/productos/mascara-capilar-bb.jpg', true);
+  ('999ad3bf-376e-406c-943b-2902348e9e08', 'Máscara Capilar B&B', 'Tratamiento intensivo natural de nutrición y reparación capilar. Devuelve suavidad, brillo y vitalidad al cabello seco, dañado o expuesto al clima patagónico.', '/productos/mascara-capilar-bb.jpg', true),
+  ('5238e833-b473-4393-a902-ed3321b9df96', 'Crema de Cannabis y Clavo de Olor', 'Pomada analgésica y desinflamante de doble acción. Combina el poder calmante del cannabis con el eugenol natural del clavo de olor para dolores musculares y articulares.', '/productos/crema-de-cannabis-y-clavo-de-olor.jpg', true),
+  ('5238e833-b473-4393-a902-ed3321b9df96', 'Bálsamo Labial Roll-On', 'Bálsamo oleoso natural con práctico aplicador a bolilla en frasco ámbar. Hidrata, nutre y protege los labios del viento y la sequedad patagónica.', '/productos/balsamo-labial-roll-on.jpg', true),
+  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Bruma Áurica Apertura de Caminos', 'Elixir aromaterapéutico artesanal diseñado para renovar la energía, destrabar bloqueos y acompañar nuevos comienzos y proyectos en el hogar o espacio personal.', '/productos/bruma-aurica-apertura-de-caminos.jpg', true),
+  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Bruma Áurica Limpieza Energética', 'Bruma purificadora elaborada con esencias botánicas patagónicas para limpiar y refrescar ambientes cargados, consultorios, hogares y el campo áurico.', '/productos/bruma-aurica-limpieza-energetica.jpg', true),
+  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Bruma Áurica Armonizante Físico y Espiritual', 'Sinergia botánica equilibradora para vaporizar en el cuerpo y el ambiente. Acompaña momentos de meditación, descanso y reconexión interior.', '/productos/bruma-aurica-armonizante-fisico-y-espiritual.jpg', true),
+  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Bruma Áurica Iluminación Áurica', 'Bruma sutil de alta vibración botánica. Aporta claridad, serenidad y luminosidad energética para comenzar el día o armonizar tus espacios.', '/productos/bruma-aurica-iluminacion-aurica.jpg', true),
+  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Bruma Áurica Amor / Amor Propio', 'Elixir floral artesanal que abraza y suaviza el plano afectivo. Ideal para cultivar el autocuidado, la calma emocional y una atmósfera cálida.', '/productos/bruma-aurica-amor-propio.jpg', true),
+  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Bruma Áurica Claridad Mental', 'Bruma refrescante y despejante pensada para acompañar jornadas de estudio, trabajo o toma de decisiones, aliviando el cansancio mental.', '/productos/bruma-aurica-claridad-mental.jpg', true),
+  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Bruma Áurica Prosperidad y Realización', 'Mezcla aromaterapéutica artesanal orientada a potenciar la abundancia, el enfoque y el bienestar en locales comerciales, escritorios y hogares.', '/productos/bruma-aurica-prosperidad-y-realizacion.jpg', true),
+  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Perfume Botánico Spray Maderas (Sándalo)', 'Perfume de bolsillo en frasco de vidrio con atomizador y tapa dorada. Fragancia de Sándalo (etiquetada como Maderas) con notas cálidas, profundas y envolventes.', '/productos/perfume-spray-bolsillo-maderas.jpg', true),
+  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Perfume Botánico Spray Rosa', 'Perfume de bolsillo en frasco de vidrio con atomizador y tapa dorada. Delicadas notas románticas de rosa andina ideales para llevar en la cartera.', '/productos/perfume-spray-bolsillo-rosa.jpg', true),
+  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Perfume Botánico Spray Lavanda', 'Perfume de bolsillo en frasco de vidrio con atomizador y tapa dorada. Aroma puro y sereno de lavanda cordillerana para refrescar y relajar durante el día.', '/productos/perfume-spray-bolsillo-lavanda.jpg', true),
+  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Perfume Botánico Spray Cítrico', 'Perfume de bolsillo en frasco de vidrio con atomizador y tapa dorada. Chispeantes notas cítricas revitalizantes y frescas para usar en cualquier momento.', '/productos/perfume-spray-bolsillo-citrico.jpg', true),
+  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Perfume Botánico Spray Jazmín', 'Perfume de bolsillo en frasco de vidrio con atomizador y tapa dorada. Fragancia floral intensa y luminosa de jazmín blanco en formato práctico.', '/productos/perfume-spray-bolsillo-jazmin.jpg', true),
+  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Perfume Botánico Roll-On Lavanda', 'Perfume oleoso concentrado con aplicador a bolilla en frasco ámbar. Aroma relajante de lavanda andina ideal para aplicar en muñecas, cuello y sienes.', '/productos/perfume-botanico-roll-on-lavanda.jpg', true),
+  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Perfume Botánico Roll-On Maderas (Sándalo)', 'Perfume oleoso concentrado con aplicador a bolilla. Fragancia de Sándalo (etiquetada como Maderas) de notas amaderadas cálidas y persistentes.', '/productos/perfume-botanico-roll-on-maderas.jpg', true),
+  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Difusor Colgante para Auto Maderas (Sándalo)', 'Aromatizador artesanal en botellita de vidrio con tapón de madera difusora. Fragancia de Sándalo (etiquetada como Maderas) para un ambiente cálido y armonioso en el vehículo.', '/productos/difusor-colgante-para-auto-maderas.jpg', true),
+  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Difusor Colgante para Auto Jazmín', 'Aromatizador artesanal colgante con tapón de madera difusora y esencia floral de jazmín. Perfuma suavemente el interior del auto de forma natural.', '/productos/difusor-colgante-para-auto-jazmin.jpg', true),
+  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Difusor Colgante para Auto Rosa', 'Aromatizador artesanal colgante con tapón de madera difusora y delicada esencia de rosas. Acompaña tus viajes con un perfume floral suave y duradero.', '/productos/difusor-colgante-para-auto-rosa.jpg', true);
 
 -- Fin del script de carga

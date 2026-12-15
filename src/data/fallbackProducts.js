@@ -32,7 +32,7 @@ export const FALLBACK_CATEGORIES = [
   }
 ];
 
-// Datos locales de respaldo con el catálogo completo oficial de Josefina Fragancias Naturales (111 productos)
+// Datos locales de respaldo con el catálogo completo oficial de Josefina Fragancias Naturales (130 productos)
 export const FALLBACK_PRODUCTS = [
   {
     "id": "prod-local-1",
@@ -1252,6 +1252,215 @@ export const FALLBACK_PRODUCTS = [
     "category_id": "999ad3bf-376e-406c-943b-2902348e9e08",
     "categories": {
       "name": "Cuidado Capilar"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-122",
+    "name": "Crema de Cannabis y Clavo de Olor",
+    "description": "Pomada analgésica y desinflamante de doble acción. Combina el poder calmante del cannabis con el eugenol natural del clavo de olor para dolores musculares y articulares.",
+    "image_url": "/productos/crema-de-cannabis-y-clavo-de-olor.jpg",
+    "category_id": "5238e833-b473-4393-a902-ed3321b9df96",
+    "categories": {
+      "name": "Cremas Corporales y Bálsamos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-123",
+    "name": "Bálsamo Labial Roll-On",
+    "description": "Bálsamo oleoso natural con práctico aplicador a bolilla en frasco ámbar. Hidrata, nutre y protege los labios del viento y la sequedad patagónica.",
+    "image_url": "/productos/balsamo-labial-roll-on.jpg",
+    "category_id": "5238e833-b473-4393-a902-ed3321b9df96",
+    "categories": {
+      "name": "Cremas Corporales y Bálsamos"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-124",
+    "name": "Bruma Áurica Apertura de Caminos",
+    "description": "Elixir aromaterapéutico artesanal diseñado para renovar la energía, destrabar bloqueos y acompañar nuevos comienzos y proyectos en el hogar o espacio personal.",
+    "image_url": "/productos/bruma-aurica-apertura-de-caminos.jpg",
+    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
+    "categories": {
+      "name": "Fragancias"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-125",
+    "name": "Bruma Áurica Limpieza Energética",
+    "description": "Bruma purificadora elaborada con esencias botánicas patagónicas para limpiar y refrescar ambientes cargados, consultorios, hogares y el campo áurico.",
+    "image_url": "/productos/bruma-aurica-limpieza-energetica.jpg",
+    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
+    "categories": {
+      "name": "Fragancias"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-126",
+    "name": "Bruma Áurica Armonizante Físico y Espiritual",
+    "description": "Sinergia botánica equilibradora para vaporizar en el cuerpo y el ambiente. Acompaña momentos de meditación, descanso y reconexión interior.",
+    "image_url": "/productos/bruma-aurica-armonizante-fisico-y-espiritual.jpg",
+    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
+    "categories": {
+      "name": "Fragancias"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-127",
+    "name": "Bruma Áurica Iluminación Áurica",
+    "description": "Bruma sutil de alta vibración botánica. Aporta claridad, serenidad y luminosidad energética para comenzar el día o armonizar tus espacios.",
+    "image_url": "/productos/bruma-aurica-iluminacion-aurica.jpg",
+    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
+    "categories": {
+      "name": "Fragancias"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-128",
+    "name": "Bruma Áurica Amor / Amor Propio",
+    "description": "Elixir floral artesanal que abraza y suaviza el plano afectivo. Ideal para cultivar el autocuidado, la calma emocional y una atmósfera cálida.",
+    "image_url": "/productos/bruma-aurica-amor-propio.jpg",
+    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
+    "categories": {
+      "name": "Fragancias"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-129",
+    "name": "Bruma Áurica Claridad Mental",
+    "description": "Bruma refrescante y despejante pensada para acompañar jornadas de estudio, trabajo o toma de decisiones, aliviando el cansancio mental.",
+    "image_url": "/productos/bruma-aurica-claridad-mental.jpg",
+    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
+    "categories": {
+      "name": "Fragancias"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-130",
+    "name": "Bruma Áurica Prosperidad y Realización",
+    "description": "Mezcla aromaterapéutica artesanal orientada a potenciar la abundancia, el enfoque y el bienestar en locales comerciales, escritorios y hogares.",
+    "image_url": "/productos/bruma-aurica-prosperidad-y-realizacion.jpg",
+    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
+    "categories": {
+      "name": "Fragancias"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-131",
+    "name": "Perfume Botánico Spray Maderas (Sándalo)",
+    "description": "Perfume de bolsillo en frasco de vidrio con atomizador y tapa dorada. Fragancia de Sándalo (etiquetada como Maderas) con notas cálidas, profundas y envolventes.",
+    "image_url": "/productos/perfume-spray-bolsillo-maderas.jpg",
+    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
+    "categories": {
+      "name": "Fragancias"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-132",
+    "name": "Perfume Botánico Spray Rosa",
+    "description": "Perfume de bolsillo en frasco de vidrio con atomizador y tapa dorada. Delicadas notas románticas de rosa andina ideales para llevar en la cartera.",
+    "image_url": "/productos/perfume-spray-bolsillo-rosa.jpg",
+    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
+    "categories": {
+      "name": "Fragancias"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-133",
+    "name": "Perfume Botánico Spray Lavanda",
+    "description": "Perfume de bolsillo en frasco de vidrio con atomizador y tapa dorada. Aroma puro y sereno de lavanda cordillerana para refrescar y relajar durante el día.",
+    "image_url": "/productos/perfume-spray-bolsillo-lavanda.jpg",
+    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
+    "categories": {
+      "name": "Fragancias"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-134",
+    "name": "Perfume Botánico Spray Cítrico",
+    "description": "Perfume de bolsillo en frasco de vidrio con atomizador y tapa dorada. Chispeantes notas cítricas revitalizantes y frescas para usar en cualquier momento.",
+    "image_url": "/productos/perfume-spray-bolsillo-citrico.jpg",
+    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
+    "categories": {
+      "name": "Fragancias"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-135",
+    "name": "Perfume Botánico Spray Jazmín",
+    "description": "Perfume de bolsillo en frasco de vidrio con atomizador y tapa dorada. Fragancia floral intensa y luminosa de jazmín blanco en formato práctico.",
+    "image_url": "/productos/perfume-spray-bolsillo-jazmin.jpg",
+    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
+    "categories": {
+      "name": "Fragancias"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-136",
+    "name": "Perfume Botánico Roll-On Lavanda",
+    "description": "Perfume oleoso concentrado con aplicador a bolilla en frasco ámbar. Aroma relajante de lavanda andina ideal para aplicar en muñecas, cuello y sienes.",
+    "image_url": "/productos/perfume-botanico-roll-on-lavanda.jpg",
+    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
+    "categories": {
+      "name": "Fragancias"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-137",
+    "name": "Perfume Botánico Roll-On Maderas (Sándalo)",
+    "description": "Perfume oleoso concentrado con aplicador a bolilla. Fragancia de Sándalo (etiquetada como Maderas) de notas amaderadas cálidas y persistentes.",
+    "image_url": "/productos/perfume-botanico-roll-on-maderas.jpg",
+    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
+    "categories": {
+      "name": "Fragancias"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-138",
+    "name": "Difusor Colgante para Auto Maderas (Sándalo)",
+    "description": "Aromatizador artesanal en botellita de vidrio con tapón de madera difusora. Fragancia de Sándalo (etiquetada como Maderas) para un ambiente cálido y armonioso en el vehículo.",
+    "image_url": "/productos/difusor-colgante-para-auto-maderas.jpg",
+    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
+    "categories": {
+      "name": "Fragancias"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-139",
+    "name": "Difusor Colgante para Auto Jazmín",
+    "description": "Aromatizador artesanal colgante con tapón de madera difusora y esencia floral de jazmín. Perfuma suavemente el interior del auto de forma natural.",
+    "image_url": "/productos/difusor-colgante-para-auto-jazmin.jpg",
+    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
+    "categories": {
+      "name": "Fragancias"
+    },
+    "is_available": true
+  },
+  {
+    "id": "prod-local-140",
+    "name": "Difusor Colgante para Auto Rosa",
+    "description": "Aromatizador artesanal colgante con tapón de madera difusora y delicada esencia de rosas. Acompaña tus viajes con un perfume floral suave y duradero.",
+    "image_url": "/productos/difusor-colgante-para-auto-rosa.jpg",
+    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
+    "categories": {
+      "name": "Fragancias"
     },
     "is_available": true
   }
