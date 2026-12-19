@@ -32,7 +32,7 @@ export const FALLBACK_CATEGORIES = [
   }
 ];
 
-// Datos locales de respaldo con el catálogo completo oficial de Josefina Fragancias Naturales (130 productos)
+// Datos locales de respaldo con el catálogo completo oficial de Josefina Fragancias Naturales (119 productos)
 export const FALLBACK_PRODUCTS = [
   {
     "id": "prod-local-1",
@@ -750,72 +750,6 @@ export const FALLBACK_PRODUCTS = [
     "is_available": true
   },
   {
-    "id": "prod-local-72",
-    "name": "Bruma Áurica de Lavanda",
-    "description": "Destilado puro de lavandas andinas. Promueve paz mental instantánea. Ideal para vaporizar sobre almohadas, sábanas o en la habitación del bebé.",
-    "image_url": "/productos/bruma-aurica-de-lavanda.jpg",
-    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
-    "categories": {
-      "name": "Fragancias"
-    },
-    "is_available": true
-  },
-  {
-    "id": "prod-local-73",
-    "name": "Bruma Áurica de Bosque Andino",
-    "description": "Notas de Ciprés cordillerano, Coihue y Pino Oregón. Brinda arraigo a la tierra, purifica el aire de espacios cerrados y conecta con la serenidad del bosque.",
-    "image_url": "/productos/bruma-aurica-de-bosque-andino.jpg",
-    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
-    "categories": {
-      "name": "Fragancias"
-    },
-    "is_available": true
-  },
-  {
-    "id": "prod-local-74",
-    "name": "Bruma Áurica de Rosas y Cedro",
-    "description": "Sinergia armonizadora que conecta con el chakra cardíaco. Destilado de rosas de jardín patagónico con notas de cedro. Contención emocional y calidez.",
-    "image_url": "/productos/bruma-aurica-de-rosas-y-cedro.jpg",
-    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
-    "categories": {
-      "name": "Fragancias"
-    },
-    "is_available": true
-  },
-  {
-    "id": "prod-local-75",
-    "name": "Bruma Áurica de Lavanda y Salvia Blanca",
-    "description": "Elixir purificador del campo áurico y limpieza espacial. Disipa energías densas en consultorios, hogares o espacios de meditación.",
-    "image_url": "/productos/bruma-aurica-de-lavanda-y-salvia-blanca.jpg",
-    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
-    "categories": {
-      "name": "Fragancias"
-    },
-    "is_available": true
-  },
-  {
-    "id": "prod-local-76",
-    "name": "Fragancia Ambiental Coco Tropical",
-    "description": "Aroma dulce y envolvente con notas de coco natural. Transforma cualquier ambiente en un espacio cálido, exótico y relajado.",
-    "image_url": "/productos/fragancia-ambiental-coco-tropical.jpg",
-    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
-    "categories": {
-      "name": "Fragancias"
-    },
-    "is_available": true
-  },
-  {
-    "id": "prod-local-77",
-    "name": "Fragancia Ambiental Naranja Andina",
-    "description": "Frescura cítrica dulce y chispeante. Aporta luminosidad y vitalidad al hogar o local comercial, eliminando olores persistentes.",
-    "image_url": "/productos/fragancia-ambiental-naranja-andina.jpg",
-    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
-    "categories": {
-      "name": "Fragancias"
-    },
-    "is_available": true
-  },
-  {
     "id": "prod-local-78",
     "name": "Fragancia Ambiental Limón Silvestre",
     "description": "Máxima sensación de frescura, limpieza y claridad mental. Aroma estimulante perfecto para cocinas, oficinas y áreas de trabajo.",
@@ -827,43 +761,10 @@ export const FALLBACK_PRODUCTS = [
     "is_available": true
   },
   {
-    "id": "prod-local-79",
-    "name": "Fragancia Ambiental Manzana Verde",
-    "description": "Nota frutal crujiente, dulce y equilibrada. Despierta recuerdos acogedores y deja una estela aromática fresca y apetecible.",
-    "image_url": "/productos/fragancia-ambiental-manzana-verde.jpg",
-    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
-    "categories": {
-      "name": "Fragancias"
-    },
-    "is_available": true
-  },
-  {
-    "id": "prod-local-80",
-    "name": "Fragancia Ambiental Frutilla Silvestre",
-    "description": "Dulzura frutal alegre y jovial inspirada en las bayas cordilleranas. Ambientación duradera para salas de estar y dormitorios.",
-    "image_url": "/productos/fragancia-ambiental-frutilla-silvestre.jpg",
-    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
-    "categories": {
-      "name": "Fragancias"
-    },
-    "is_available": true
-  },
-  {
     "id": "prod-local-81",
     "name": "Fragancia Ambiental Uva Dulce",
     "description": "Aroma frutal profundo y persistente con notas avainilladas y de uva madura. Crea un entorno distinguido y perfumado.",
     "image_url": "/productos/fragancia-ambiental-uva-dulce.jpg",
-    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
-    "categories": {
-      "name": "Fragancias"
-    },
-    "is_available": true
-  },
-  {
-    "id": "prod-local-82",
-    "name": "Fragancia Ambiental Violeta",
-    "description": "Delicada fragancia floral clásica. Suave, sutil y elegante, recomendada para ambientes de descanso o vestidores.",
-    "image_url": "/productos/fragancia-ambiental-violeta.jpg",
     "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
     "categories": {
       "name": "Fragancias"
@@ -897,28 +798,6 @@ export const FALLBACK_PRODUCTS = [
     "name": "Fragancia Ambiental Sándalo Oriental (Maderas)",
     "description": "Fragancia de Sándalo (etiquetada como Maderas). Madera sagrada aromática de notas cálidas y profundas. Fomenta la concentración, la meditación y el recogimiento espiritual.",
     "image_url": "/productos/fragancia-ambiental-sandalo-oriental.jpg",
-    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
-    "categories": {
-      "name": "Fragancias"
-    },
-    "is_available": true
-  },
-  {
-    "id": "prod-local-86",
-    "name": "Fragancia Ambiental Almendra Dulce",
-    "description": "Aroma cremoso, suave y reconfortante. Brinda sensación de protección y bienestar en espacios familiares.",
-    "image_url": "/productos/fragancia-ambiental-almendra-dulce.jpg",
-    "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
-    "categories": {
-      "name": "Fragancias"
-    },
-    "is_available": true
-  },
-  {
-    "id": "prod-local-87",
-    "name": "Fragancia Ambiental Vainilla Colonial",
-    "description": "Dulzura gourmand que reconforta y genera una atmósfera sumamente cálida y acogedora en cualquier rincón del hogar.",
-    "image_url": "/productos/fragancia-ambiental-vainilla-colonial.jpg",
     "category_id": "9cddbc4a-d91a-42d0-9fff-d637235903b8",
     "categories": {
       "name": "Fragancias"

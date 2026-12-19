@@ -1,5 +1,5 @@
 -- ==============================================================================
--- CATÁLOGO COMPLETO JOSEFINA FRAGANCIAS NATURALES (130 PRODUCTOS)
+-- CATÁLOGO COMPLETO JOSEFINA FRAGANCIAS NATURALES (119 PRODUCTOS)
 -- ==============================================================================
 -- Ejecutar en Supabase Dashboard > SQL Editor > Run
 -- Mapea directamente a los UUIDs existentes de las categorías en producción.
@@ -8,7 +8,7 @@
 -- 1. Eliminar productos previos para evitar duplicaciones
 DELETE FROM public.products;
 
--- 2. Insertar los 130 productos oficiales desduplicados con sus imágenes
+-- 2. Insertar los 119 productos oficiales desduplicados con sus imágenes
 INSERT INTO public.products (category_id, name, description, image_url, is_available)
 VALUES
   ('5238e833-b473-4393-a902-ed3321b9df96', 'Crema de Caléndula', 'Bálsamo calmante y regenerador elaborado con flores de caléndula y cera pura de abejas. Alivia paspaduras, dermatitis, eczemas y pieles sensibles o irritadas.', '/productos/crema-de-calendula.jpg', true),
@@ -76,22 +76,11 @@ VALUES
   ('859b21c0-4489-41ef-824d-cf2a90107095', 'Sales de Baño Frasco Mini — Edición Navideña', 'Presentación especial de regalo en bolsita de organza blanca lista para obsequiar. Frasco mini con tapa negra y detalle de strass, ideal como detalle navideño artesanal.', '/productos/sales-de-bano-edicion-navidena-frasco-mini.jpg', true),
   ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Bruma Áurica de Jazmín', 'Hidrolato floral con notas puras de jazmín blanco. Despierta sensaciones de optimismo, calidez afectiva y armoniza el campo vibracional personal.', '/productos/bruma-aurica-de-jazmin.jpg', true),
   ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Bruma Áurica Cítrica', 'Elixir energizante con aceites esenciales de naranja dulce, limón y bergamota. Despeja el cansancio mental, alegra los ambientes y renueva la energía.', '/productos/bruma-aurica-citrica.jpg', true),
-  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Bruma Áurica de Lavanda', 'Destilado puro de lavandas andinas. Promueve paz mental instantánea. Ideal para vaporizar sobre almohadas, sábanas o en la habitación del bebé.', '/productos/bruma-aurica-de-lavanda.jpg', true),
-  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Bruma Áurica de Bosque Andino', 'Notas de Ciprés cordillerano, Coihue y Pino Oregón. Brinda arraigo a la tierra, purifica el aire de espacios cerrados y conecta con la serenidad del bosque.', '/productos/bruma-aurica-de-bosque-andino.jpg', true),
-  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Bruma Áurica de Rosas y Cedro', 'Sinergia armonizadora que conecta con el chakra cardíaco. Destilado de rosas de jardín patagónico con notas de cedro. Contención emocional y calidez.', '/productos/bruma-aurica-de-rosas-y-cedro.jpg', true),
-  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Bruma Áurica de Lavanda y Salvia Blanca', 'Elixir purificador del campo áurico y limpieza espacial. Disipa energías densas en consultorios, hogares o espacios de meditación.', '/productos/bruma-aurica-de-lavanda-y-salvia-blanca.jpg', true),
-  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Fragancia Ambiental Coco Tropical', 'Aroma dulce y envolvente con notas de coco natural. Transforma cualquier ambiente en un espacio cálido, exótico y relajado.', '/productos/fragancia-ambiental-coco-tropical.jpg', true),
-  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Fragancia Ambiental Naranja Andina', 'Frescura cítrica dulce y chispeante. Aporta luminosidad y vitalidad al hogar o local comercial, eliminando olores persistentes.', '/productos/fragancia-ambiental-naranja-andina.jpg', true),
   ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Fragancia Ambiental Limón Silvestre', 'Máxima sensación de frescura, limpieza y claridad mental. Aroma estimulante perfecto para cocinas, oficinas y áreas de trabajo.', '/productos/fragancia-ambiental-limon-silvestre.jpg', true),
-  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Fragancia Ambiental Manzana Verde', 'Nota frutal crujiente, dulce y equilibrada. Despierta recuerdos acogedores y deja una estela aromática fresca y apetecible.', '/productos/fragancia-ambiental-manzana-verde.jpg', true),
-  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Fragancia Ambiental Frutilla Silvestre', 'Dulzura frutal alegre y jovial inspirada en las bayas cordilleranas. Ambientación duradera para salas de estar y dormitorios.', '/productos/fragancia-ambiental-frutilla-silvestre.jpg', true),
   ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Fragancia Ambiental Uva Dulce', 'Aroma frutal profundo y persistente con notas avainilladas y de uva madura. Crea un entorno distinguido y perfumado.', '/productos/fragancia-ambiental-uva-dulce.jpg', true),
-  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Fragancia Ambiental Violeta', 'Delicada fragancia floral clásica. Suave, sutil y elegante, recomendada para ambientes de descanso o vestidores.', '/productos/fragancia-ambiental-violeta.jpg', true),
   ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Fragancia Ambiental Pétalos de Rosa', 'El clásico y distinguido aroma floral de la rosa de verano. Llena los espacios de armonía, romanticismo y sosiego.', '/productos/fragancia-ambiental-petalos-de-rosa.jpg', true),
   ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Fragancia Ambiental Bouquet Floral', 'Combinación equilibrada de flores andinas frescas. Una brisa primaveral permanente para aromatizar el hogar.', '/productos/fragancia-ambiental-bouquet-floral.jpg', true),
   ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Fragancia Ambiental Sándalo Oriental (Maderas)', 'Fragancia de Sándalo (etiquetada como Maderas). Madera sagrada aromática de notas cálidas y profundas. Fomenta la concentración, la meditación y el recogimiento espiritual.', '/productos/fragancia-ambiental-sandalo-oriental.jpg', true),
-  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Fragancia Ambiental Almendra Dulce', 'Aroma cremoso, suave y reconfortante. Brinda sensación de protección y bienestar en espacios familiares.', '/productos/fragancia-ambiental-almendra-dulce.jpg', true),
-  ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Fragancia Ambiental Vainilla Colonial', 'Dulzura gourmand que reconforta y genera una atmósfera sumamente cálida y acogedora en cualquier rincón del hogar.', '/productos/fragancia-ambiental-vainilla-colonial.jpg', true),
   ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Perfume Botánico Roll-On Rosa', 'Perfume oleoso concentrado con aplicador a bolilla. Notas románticas de rosa andina para aplicar en muñecas, cuello y escote.', '/productos/perfume-botanico-roll-on-rosa.jpg', true),
   ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Perfume Botánico Roll-On Jazmín', 'Fragancia personal botánica intensa y sensual. Formato de bolsillo ideal para renovar el aroma en cualquier momento del día.', '/productos/perfume-botanico-roll-on-jazmin.jpg', true),
   ('9cddbc4a-d91a-42d0-9fff-d637235903b8', 'Perfume Botánico Roll-On Cítrico', 'Chispeante toque aromaterapéutico energizante. Aplicar en sienes y pulsos para disipar el cansancio y recargar vitalidad.', '/productos/perfume-botanico-roll-on-citrico.jpg', true),
