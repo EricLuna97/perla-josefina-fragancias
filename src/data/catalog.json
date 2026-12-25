@@ -1,0 +1,988 @@
+{
+  "categories": [
+    {
+      "id": "aceites-terapeuticos",
+      "name": "Aceites Terapéuticos",
+      "order": 1
+    },
+    {
+      "id": "tinturas-madre",
+      "name": "Tinturas Madre",
+      "order": 2
+    },
+    {
+      "id": "cremas-corporales-y-balsamos",
+      "name": "Cremas Corporales y Bálsamos",
+      "order": 3
+    },
+    {
+      "id": "fragancias",
+      "name": "Fragancias",
+      "order": 4
+    },
+    {
+      "id": "cuidado-capilar",
+      "name": "Cuidado Capilar",
+      "order": 5
+    },
+    {
+      "id": "sales-de-bano",
+      "name": "Sales de Baño",
+      "order": 6
+    }
+  ],
+  "products": [
+    {
+      "id": "crema-de-calendula",
+      "name": "Crema de Caléndula",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Bálsamo calmante y regenerador elaborado con flores de caléndula y cera pura de abejas. Alivia paspaduras, dermatitis, eczemas y pieles sensibles o irritadas.",
+      "image_url": "/productos/crema-de-calendula.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-de-rosa-mosqueta",
+      "name": "Crema de Rosa Mosqueta",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Nutrición facial intensiva y regenerador celular natural. Rica en ácidos grasos esenciales y antioxidantes. Atenúa cicatrices, manchas y líneas de expresión.",
+      "image_url": "/productos/crema-de-rosa-mosqueta.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-de-ortiga",
+      "name": "Crema de Ortiga",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Fórmula descongestiva y activadora de la circulación periférica. Alivia dolores reumáticos, pesadez en piernas cansadas y molestias por várices.",
+      "image_url": "/productos/crema-de-ortiga.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-de-diente-de-leon",
+      "name": "Crema de Diente de León",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Depurativa cutánea y revitalizante celular. Ayuda a atenuar manchas dérmicas, estimula la eliminación de toxinas en la piel y aporta luminosidad.",
+      "image_url": "/productos/crema-de-diente-de-leon.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-de-consuelda",
+      "name": "Crema de Consuelda",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Poderoso regenerador celular con alantoína natural. Indicada para fisuras, regeneración de tejidos, contusiones óseas, ligamentos y articulaciones.",
+      "image_url": "/productos/crema-de-consuelda.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-de-cannabis",
+      "name": "Crema de Cannabis",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Alivio profundo para dolores articulares y musculares crónicos. Potente acción antiinflamatoria y calmante local para contracturas y rigidez.",
+      "image_url": "/productos/crema-de-cannabis.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-de-hiperico",
+      "name": "Crema de Hipérico",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Pomada bermellón a base de flor de San Juan. Regeneradora de terminaciones nerviosas, alivia dolores neurálgicos, quemaduras leves y golpes.",
+      "image_url": "/productos/crema-de-hiperico.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-de-panil",
+      "name": "Crema de Pañil",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Arbusto medicinal patagónico con alta capacidad cicatrizante. Recomendada para úlceras dérmicas, grietas, heridas de difícil curación y afecciones cutáneas.",
+      "image_url": "/productos/crema-de-panil.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-de-enebro",
+      "name": "Crema de Enebro",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Pomada calorífica y descontracturante. Con bayas de enebro andino, ideal para masajes previos a la actividad física o para disipar rigidez tensional.",
+      "image_url": "/productos/crema-de-enebro.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-de-curcuma",
+      "name": "Crema de Cúrcuma",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Potente antioxidante y antiinflamatorio natural. Alivia inflamaciones articulares localizadas y protege la piel contra el envejecimiento prematuro.",
+      "image_url": "/productos/crema-de-curcuma.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-balsamo-pectoral",
+      "name": "Crema Bálsamo Pectoral",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Ungüento balsámico con esencias pectorales cordilleranas. Alivia resfríos, tos y congestión nasal mediante masajes suaves en pecho, cuello y espalda.",
+      "image_url": "/productos/crema-balsamo-pectoral.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-mix-31",
+      "name": "Crema MIX 31",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Sinergia maestra de 31 hierbas botánicas puras. Proporciona bienestar integral, relaja tensiones musculares acumuladas y refresca los sentidos.",
+      "image_url": "/productos/crema-mix-31.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-articulaciones",
+      "name": "Crema Articulaciones",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Fórmula combinada de hierbas andinas para artrosis, rigidez matutina y dolores articulares degenerativos o producidos por el frío.",
+      "image_url": "/productos/crema-articulaciones.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-de-lavanda-e-hiperico",
+      "name": "Crema de Lavanda e Hipérico",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Armonía y equilibrio integral. Calma la irritación dérmica, relaja el sistema nervioso central y facilita la desconexión mental y el sosiego.",
+      "image_url": "/productos/crema-de-lavanda-e-hiperico.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-de-consuelda-cannabis-y-clavo-de-olor",
+      "name": "Crema de Consuelda, Cannabis y Clavo de Olor",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Tratamiento intensivo analgésico de triple acción. Alivio inmediato para dolores intensos musculares, contracturas lumbares y afecciones articulares.",
+      "image_url": "/productos/crema-de-consuelda-cannabis-y-clavo-de-olor.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-de-cannabis-y-calendula",
+      "name": "Crema de Cannabis y Caléndula",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Combinación equilibrada de relajación muscular y cuidado dérmico. Desinflama la zona mientras regenera e hidrata profundamente la piel.",
+      "image_url": "/productos/crema-de-cannabis-y-calendula.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-de-lavanda-y-rosa",
+      "name": "Crema de Lavanda y Rosa",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Cuidado facial y corporal sedoso. Suaviza la piel, relaja los sentidos y proporciona una experiencia aromaterapéutica relajante de descanso.",
+      "image_url": "/productos/crema-de-lavanda-y-rosa.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-de-arnica",
+      "name": "Crema de Árnica",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Pomada antiinflamatoria por excelencia. Acelera la reabsorción de hematomas, calma torceduras, esguinces, moretones y dolores por traumatismos.",
+      "image_url": "/productos/crema-de-arnica.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-de-hiperico-consuelda-y-alcanfor",
+      "name": "Crema de Hipérico, Consuelda y Alcanfor",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Fórmula sinérgica regeneradora y analgésica. Ideal para deportistas o trabajos con esfuerzo físico, repara fibras musculares y ligamentos.",
+      "image_url": "/productos/crema-de-hiperico-consuelda-y-alcanfor.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-de-cannabis-aloe-vera-y-esencia-de-rosa",
+      "name": "Crema de Cannabis, Aloe Vera y Esencia de Rosa",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Emulsión hidratante facial antiedad de textura liviana. Nutrición celular profunda, frescura calmante y aroma sutil de rosas silvestres.",
+      "image_url": "/productos/crema-de-cannabis-aloe-vera-y-esencia-de-rosa.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-de-jazmin",
+      "name": "Crema de Jazmín",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Crema humectante sensorial de jazmín blanco. Despierta sensaciones de optimismo, nutre la piel seca y disipa tensiones acumuladas en el día.",
+      "image_url": "/productos/crema-de-jazmin.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-citrica",
+      "name": "Crema Cítrica",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Tonificante dérmico energizante elaborado con notas cítricas patagónicas. Devuelve la vitalidad a la piel apagada y aporta frescura matutina.",
+      "image_url": "/productos/crema-citrica.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-bebible-de-ortiga",
+      "name": "Aceite Bebible de Ortiga",
+      "category": "Aceites Terapéuticos",
+      "description": "Maceración pura rica en hierro orgánico, clorofila y minerales esenciales. Remineralizante para combatir anemia, fatiga y purificar la sangre. Apto uso interno.",
+      "image_url": "/productos/aceite-bebible-de-ortiga.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-bebible-de-panil",
+      "name": "Aceite Bebible de Pañil",
+      "category": "Aceites Terapéuticos",
+      "description": "Extracto oleoso de la flora nativa patagónica. Protector hepático, depurativo biliar y reconstituyente gástrico. 10 a 15 gotas sublinguales o en agua.",
+      "image_url": "/productos/aceite-bebible-de-panil.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-bebible-de-hinojo",
+      "name": "Aceite Bebible de Hinojo",
+      "category": "Aceites Terapéuticos",
+      "description": "Macerado carminativo y digestivo natural. Elimina gases, calma cólicos intestinales, relaja espasmos digestivos y favorece digestiones livianas.",
+      "image_url": "/productos/aceite-bebible-de-hinojo.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-bebible-de-diente-de-leon",
+      "name": "Aceite Bebible de Diente de León",
+      "category": "Aceites Terapéuticos",
+      "description": "Excelente tónico depurativo para el hígado y riñones. Estimula la secreción de bilis, depura impurezas orgánicas y mejora la asimilación nutricional.",
+      "image_url": "/productos/aceite-bebible-de-diente-de-leon.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-de-calendula",
+      "name": "Aceite de Caléndula",
+      "category": "Aceites Terapéuticos",
+      "description": "Maceración solar en aceite puro de flores de caléndula. Emoliente ultra suave para pieles sensibles, cicatrización y dermatitis. Apto bebés y mamás.",
+      "image_url": "/productos/aceite-de-calendula.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-bebible-memory-mix-8",
+      "name": "Aceite Bebible Memory MIX 8",
+      "category": "Aceites Terapéuticos",
+      "description": "Fórmula neuroestimulante con 8 hierbas sinérgicas. Mejora la oxigenación cerebral, retención nemotécnica, agilidad mental y claridad en jornadas intensas.",
+      "image_url": "/productos/aceite-bebible-memory-mix-8.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-bebible-y-corporal-mix-31",
+      "name": "Aceite Bebible y Corporal MIX 31",
+      "category": "Aceites Terapéuticos",
+      "description": "Sinergia maestra polivalente. Se puede ingerir como tónico equilibrador o aplicar en sienes, nuca y zonas tensionales para alivio inmediato del dolor de cabeza.",
+      "image_url": "/productos/aceite-bebible-y-corporal-mix-31.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-de-cannabis-medicinal",
+      "name": "Aceite de Cannabis Medicinal",
+      "category": "Aceites Terapéuticos",
+      "description": "Extracto fitoterapéutico de amplio espectro. Calma dolores articulares crónicos, modula estados de insomnio y relaja contracturas severas.",
+      "image_url": "/productos/aceite-de-cannabis-medicinal.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-rescate",
+      "name": "Aceite Rescate",
+      "category": "Aceites Terapéuticos",
+      "description": "Fórmula armonizadora para momentos de crisis, shock emocional, estrés agudo y ataques de pánico. Aporta calma, templanza y equilibrio emocional.",
+      "image_url": "/productos/aceite-rescate.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-de-rosa-mosqueta-puro",
+      "name": "Aceite de Rosa Mosqueta Puro",
+      "category": "Aceites Terapéuticos",
+      "description": "Puro de primera prensada en frío de la Comarca Andina. Altísima concentración de retinol natural y vitamina C. Regenera cicatrices, arrugas y estrías.",
+      "image_url": "/productos/aceite-de-rosa-mosqueta-puro.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-de-consuelda",
+      "name": "Aceite de Consuelda",
+      "category": "Aceites Terapéuticos",
+      "description": "Macerado oleoso específico para ligamentos, articulaciones y huesos. Acelera la recuperación en esguinces, fisuras, desgarros y tendinitis.",
+      "image_url": "/productos/aceite-de-consuelda.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-articulaciones",
+      "name": "Aceite Articulaciones",
+      "category": "Aceites Terapéuticos",
+      "description": "Óleo medicinal formulado para fricciones en zonas rígidas o afectadas por reuma y artrosis. Penetra profundamente estimulando la movilidad.",
+      "image_url": "/productos/aceite-articulaciones.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-de-hiperico-hierba-de-san-juan",
+      "name": "Aceite de Hipérico (Hierba de San Juan)",
+      "category": "Aceites Terapéuticos",
+      "description": "El legendario aceite bermellón. Analgésico y desinflamante para pinzamientos del nervio ciático, dolores lumbares, quemaduras superficiales y hematomas.",
+      "image_url": "/productos/aceite-de-hiperico-hierba-de-san-juan.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-de-enebro",
+      "name": "Aceite de Enebro",
+      "category": "Aceites Terapéuticos",
+      "description": "Macerado calorífico descontracturante. Muy apreciado para masajes corporales deportivos, alivia calambres y prepara los músculos para el movimiento.",
+      "image_url": "/productos/aceite-de-enebro.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-bebible-de-curcuma",
+      "name": "Aceite Bebible de Cúrcuma",
+      "category": "Aceites Terapéuticos",
+      "description": "Extracto bebible rico en curcuminoides biodisponibles. Potente antiinflamatorio sistémico celular, protege el sistema gastrointestinal y las articulaciones.",
+      "image_url": "/productos/aceite-bebible-de-curcuma.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-de-oregano",
+      "name": "Aceite de Orégano",
+      "category": "Aceites Terapéuticos",
+      "description": "Concentrado botánico de carvacrol. Antimicrobiano natural, combate levaduras y parásitos, estimula el sistema inmunológico y depura el organismo.",
+      "image_url": "/productos/aceite-de-oregano.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-balsamo-pectoral",
+      "name": "Aceite Bálsamo Pectoral",
+      "category": "Aceites Terapéuticos",
+      "description": "Óleo para fricción pectoral con esencias descongestivas andinas. Facilita la respiración fluida y el descanso nocturno en estados gripales.",
+      "image_url": "/productos/aceite-balsamo-pectoral.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-de-arnica-y-clavo-de-olor",
+      "name": "Aceite de Árnica y Clavo de Olor",
+      "category": "Aceites Terapéuticos",
+      "description": "Fórmula de gran poder analgésico tópico. El eugenol del clavo y la helenalina del árnica calman dolores punzantes en articulaciones y tendones.",
+      "image_url": "/productos/aceite-de-arnica-y-clavo-de-olor.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-de-hiperico-alcanfor-consuelda-y-cannabis",
+      "name": "Aceite de Hipérico, Alcanfor, Consuelda y Cannabis",
+      "category": "Aceites Terapéuticos",
+      "description": "Fórmula magistral de cuatro principios activos combinados. Alivio integral de choque para dolores musculares severos, lumbagos y ciática.",
+      "image_url": "/productos/aceite-de-hiperico-alcanfor-consuelda-y-cannabis.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-para-masajes-drenaje-linfatico",
+      "name": "Aceite para Masajes Drenaje Linfático",
+      "category": "Aceites Terapéuticos",
+      "description": "Mezcla oleosa activadora de la circulación de retorno. Facilita las maniobras de drenaje linfático manual y ayuda a descongestionar piernas hinchadas.",
+      "image_url": "/productos/aceite-para-masajes-drenaje-linfatico.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-para-masajes-pie-diabetico",
+      "name": "Aceite para Masajes Pie Diabético",
+      "category": "Aceites Terapéuticos",
+      "description": "Fórmula protectora altamente humectante. Diseñada para reactivar la microcirculación periférica, prevenir grietas y nutrir la piel vulnerable.",
+      "image_url": "/productos/aceite-para-masajes-pie-diabetico.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-bebible-antiparasitario",
+      "name": "Aceite Bebible Antiparasitario",
+      "category": "Aceites Terapéuticos",
+      "description": "Combinación tradicional de hierbas depurativas que ayudan a expulsar parásitos intestinales y desintoxicar el tracto digestivo de forma natural.",
+      "image_url": "/productos/aceite-bebible-antiparasitario.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-de-cannabis-y-calendula",
+      "name": "Aceite de Cannabis y Caléndula",
+      "category": "Aceites Terapéuticos",
+      "description": "Óleo calmante dual para masajes y aplicaciones dérmicas. Une el poder desinflamante del cannabis con la profunda reparación celular de la caléndula.",
+      "image_url": "/productos/aceite-de-cannabis-y-calendula.jpg",
+      "is_available": true
+    },
+    {
+      "id": "tintura-madre-de-diente-de-leon",
+      "name": "Tintura Madre de Diente de León",
+      "category": "Tinturas Madre",
+      "description": "Extracto hidroalcohólico puro de Taraxacum officinale. Excelente desintoxicante hepático y renal. Tomar 20 gotas en medio vaso de agua antes de las comidas.",
+      "image_url": "/productos/tintura-madre-de-diente-de-leon.jpg",
+      "is_available": true
+    },
+    {
+      "id": "tintura-madre-de-ortiga",
+      "name": "Tintura Madre de Ortiga",
+      "category": "Tinturas Madre",
+      "description": "Extracto concentrado silvestre rico en hierro y oligoelementos. Indicado para decaimiento físico, caída del cabello, anemias estacionales y purificación.",
+      "image_url": "/productos/tintura-madre-de-ortiga.jpg",
+      "is_available": true
+    },
+    {
+      "id": "tintura-madre-de-consuelda",
+      "name": "Tintura Madre de Consuelda",
+      "category": "Tinturas Madre",
+      "description": "Concentrado botánico de alantoína para estimulación y regeneración celular. Apoya la recuperación de fisuras óseas, roturas fibrilares y ligamentos.",
+      "image_url": "/productos/tintura-madre-de-consuelda.jpg",
+      "is_available": true
+    },
+    {
+      "id": "tintura-madre-de-cannabis",
+      "name": "Tintura Madre de Cannabis",
+      "category": "Tinturas Madre",
+      "description": "Extracto herbal hidroalcohólico que modula el sistema endocannabinoide. Favorece la distensión muscular, induce al sueño y modula dolores crónicos.",
+      "image_url": "/productos/tintura-madre-de-cannabis.jpg",
+      "is_available": true
+    },
+    {
+      "id": "tintura-madre-de-hiperico",
+      "name": "Tintura Madre de Hipérico",
+      "category": "Tinturas Madre",
+      "description": "El célebre antidepresivo y equilibrador del ánimo natural. Disipa la melancolía, alivia la ansiedad y restaura la energía anímica interior.",
+      "image_url": "/productos/tintura-madre-de-hiperico.jpg",
+      "is_available": true
+    },
+    {
+      "id": "tintura-madre-de-panil",
+      "name": "Tintura Madre de Pañil",
+      "category": "Tinturas Madre",
+      "description": "Medicina ancestral de los bosques patagónicos. Cicatrizante estomacal para gastritis, úlceras digestivas y desinflamación de mucosas.",
+      "image_url": "/productos/tintura-madre-de-panil.jpg",
+      "is_available": true
+    },
+    {
+      "id": "tintura-madre-de-enebro",
+      "name": "Tintura Madre de Enebro",
+      "category": "Tinturas Madre",
+      "description": "Poderoso diurético natural. Facilita la depuración renal, ayuda a eliminar el exceso de ácido úrico y combate la retención hídrica corporal.",
+      "image_url": "/productos/tintura-madre-de-enebro.jpg",
+      "is_available": true
+    },
+    {
+      "id": "tintura-madre-rescate",
+      "name": "Tintura Madre Rescate",
+      "category": "Tinturas Madre",
+      "description": "Gotas de serenidad inmediata ante situaciones de angustia, susto, pánico o nerviosismo agudo. Restablece la paz mental y la estabilidad emocional.",
+      "image_url": "/productos/tintura-madre-rescate.jpg",
+      "is_available": true
+    },
+    {
+      "id": "tintura-madre-melena-de-leon",
+      "name": "Tintura Madre Melena de León",
+      "category": "Tinturas Madre",
+      "description": "Extracto del poderoso hongo adaptógeno Hericium erinaceus. Fomenta el factor de crecimiento nervioso (NGF), la plasticidad cerebral y la salud digestiva.",
+      "image_url": "/productos/tintura-madre-melena-de-leon.jpg",
+      "is_available": true
+    },
+    {
+      "id": "tintura-madre-de-jarilla",
+      "name": "Tintura Madre de Jarilla",
+      "category": "Tinturas Madre",
+      "description": "Arbusto sagrado de la estepa andina. Potente depurativo orgánico, alivia afecciones respiratorias, reumatismo y purifica el torrente sanguíneo.",
+      "image_url": "/productos/tintura-madre-de-jarilla.jpg",
+      "is_available": true
+    },
+    {
+      "id": "sales-de-bano-rosa-clavo-de-olor-e-hibiscus",
+      "name": "Sales de Baño: Rosa, Clavo de Olor e Hibiscus",
+      "category": "Sales de Baño",
+      "description": "Sales minerales patagónicas con flores de hibiscus, pétalos de rosa y clavo. Baño relajante para el corazón, suaviza la piel y brinda contención sensorial.",
+      "image_url": "/productos/sales-de-bano-rosa-clavo-de-olor-e-hibiscus.jpg",
+      "is_available": true
+    },
+    {
+      "id": "sales-de-bano-citrica-ruda-y-diente-de-leon",
+      "name": "Sales de Baño: Cítrica, Ruda y Diente de León",
+      "category": "Sales de Baño",
+      "description": "Mezcla depurativa y de limpieza energética. Ideal para pediluvios nocturnos que descargan la pesadez de los pies, estimulan la circulación y quitan tensiones.",
+      "image_url": "/productos/sales-de-bano-citrica-ruda-y-diente-de-leon.jpg",
+      "is_available": true
+    },
+    {
+      "id": "sales-de-bano-jazmin-calendula-romero-y-salvia",
+      "name": "Sales de Baño: Jazmín, Caléndula, Romero y Salvia",
+      "category": "Sales de Baño",
+      "description": "Sales reconfortantes y tonificantes. El romero y la salvia despejan el cuerpo cansado, mientras la caléndula suaviza la piel y el jazmín aporta calidez vital.",
+      "image_url": "/productos/sales-de-bano-jazmin-calendula-romero-y-salvia.jpg",
+      "is_available": true
+    },
+    {
+      "id": "sales-de-bano-sandalo-manzanilla-y-pasionaria",
+      "name": "Sales de Baño: Sándalo, Manzanilla y Pasionaria",
+      "category": "Sales de Baño",
+      "description": "Sinergia calmante profunda para baños de inmersión antes de acostarse. Aquietan la mente inquieta y facilitan un sueño reparador continuo.",
+      "image_url": "/productos/sales-de-bano-sandalo-manzanilla-y-pasionaria.jpg",
+      "is_available": true
+    },
+    {
+      "id": "sales-de-bano-lavanda-hiperico-y-canela",
+      "name": "Sales de Baño: Lavanda, Hipérico y Canela",
+      "category": "Sales de Baño",
+      "description": "Especialmente formuladas para aliviar dolores musculares y lumbares. Descontracturan la musculatura y disipan el cansancio tras un día agitado.",
+      "image_url": "/productos/sales-de-bano-lavanda-hiperico-y-canela.jpg",
+      "is_available": true
+    },
+    {
+      "id": "sales-de-bano-edicion-navidena-frasco-grande",
+      "name": "Sales de Baño Frasco Grande — Edición Navideña",
+      "category": "Sales de Baño",
+      "description": "Presentación especial de regalo en bolsita de organza blanca lista para obsequiar. Frasco de vidrio con tapa dorada disponible en nuestras variedades artesanales de sales minerales patagónicas.",
+      "image_url": "/productos/sales-de-bano-edicion-navidena-frasco-grande.jpg",
+      "is_available": true
+    },
+    {
+      "id": "sales-de-bano-edicion-navidena-tubo-plastico",
+      "name": "Sales de Baño Tubo de Plástico — Edición Navideña",
+      "category": "Sales de Baño",
+      "description": "Presentación especial de regalo en bolsita de organza blanca lista para obsequiar. Tubo de plástico decorado con detalle de strass y sello Hecho en El Bolsón, disponible en nuestras variedades de sales de baño.",
+      "image_url": "/productos/sales-de-bano-edicion-navidena-tubo-plastico.jpg",
+      "is_available": true
+    },
+    {
+      "id": "sales-de-bano-edicion-navidena-frasco-mini",
+      "name": "Sales de Baño Frasco Mini — Edición Navideña",
+      "category": "Sales de Baño",
+      "description": "Presentación especial de regalo en bolsita de organza blanca lista para obsequiar. Frasco mini con tapa negra y detalle de strass, ideal como detalle navideño artesanal.",
+      "image_url": "/productos/sales-de-bano-edicion-navidena-frasco-mini.jpg",
+      "is_available": true
+    },
+    {
+      "id": "bruma-aurica-de-jazmin",
+      "name": "Bruma Áurica de Jazmín",
+      "category": "Fragancias",
+      "description": "Hidrolato floral con notas puras de jazmín blanco. Despierta sensaciones de optimismo, calidez afectiva y armoniza el campo vibracional personal.",
+      "image_url": "/productos/bruma-aurica-de-jazmin.jpg",
+      "is_available": true
+    },
+    {
+      "id": "bruma-aurica-citrica",
+      "name": "Bruma Áurica Cítrica",
+      "category": "Fragancias",
+      "description": "Elixir energizante con aceites esenciales de naranja dulce, limón y bergamota. Despeja el cansancio mental, alegra los ambientes y renueva la energía.",
+      "image_url": "/productos/bruma-aurica-citrica.jpg",
+      "is_available": true
+    },
+    {
+      "id": "fragancia-ambiental-limon-silvestre",
+      "name": "Fragancia Ambiental Limón Silvestre",
+      "category": "Fragancias",
+      "description": "Máxima sensación de frescura, limpieza y claridad mental. Aroma estimulante perfecto para cocinas, oficinas y áreas de trabajo.",
+      "image_url": "/productos/fragancia-ambiental-limon-silvestre.jpg",
+      "is_available": true
+    },
+    {
+      "id": "fragancia-ambiental-uva-dulce",
+      "name": "Fragancia Ambiental Uva Dulce",
+      "category": "Fragancias",
+      "description": "Aroma frutal profundo y persistente con notas avainilladas y de uva madura. Crea un entorno distinguido y perfumado.",
+      "image_url": "/productos/fragancia-ambiental-uva-dulce.jpg",
+      "is_available": true
+    },
+    {
+      "id": "fragancia-ambiental-petalos-de-rosa",
+      "name": "Fragancia Ambiental Pétalos de Rosa",
+      "category": "Fragancias",
+      "description": "El clásico y distinguido aroma floral de la rosa de verano. Llena los espacios de armonía, romanticismo y sosiego.",
+      "image_url": "/productos/fragancia-ambiental-petalos-de-rosa.jpg",
+      "is_available": true
+    },
+    {
+      "id": "fragancia-ambiental-bouquet-floral",
+      "name": "Fragancia Ambiental Bouquet Floral",
+      "category": "Fragancias",
+      "description": "Combinación equilibrada de flores andinas frescas. Una brisa primaveral permanente para aromatizar el hogar.",
+      "image_url": "/productos/fragancia-ambiental-bouquet-floral.jpg",
+      "is_available": true
+    },
+    {
+      "id": "fragancia-ambiental-sandalo-oriental",
+      "name": "Fragancia Ambiental Sándalo Oriental (Maderas)",
+      "category": "Fragancias",
+      "description": "Fragancia de Sándalo (etiquetada como Maderas). Madera sagrada aromática de notas cálidas y profundas. Fomenta la concentración, la meditación y el recogimiento espiritual.",
+      "image_url": "/productos/fragancia-ambiental-sandalo-oriental.jpg",
+      "is_available": true
+    },
+    {
+      "id": "perfume-botanico-roll-on-rosa",
+      "name": "Perfume Botánico Roll-On Rosa",
+      "category": "Fragancias",
+      "description": "Perfume oleoso concentrado con aplicador a bolilla. Notas románticas de rosa andina para aplicar en muñecas, cuello y escote.",
+      "image_url": "/productos/perfume-botanico-roll-on-rosa.jpg",
+      "is_available": true
+    },
+    {
+      "id": "perfume-botanico-roll-on-jazmin",
+      "name": "Perfume Botánico Roll-On Jazmín",
+      "category": "Fragancias",
+      "description": "Fragancia personal botánica intensa y sensual. Formato de bolsillo ideal para renovar el aroma en cualquier momento del día.",
+      "image_url": "/productos/perfume-botanico-roll-on-jazmin.jpg",
+      "is_available": true
+    },
+    {
+      "id": "perfume-botanico-roll-on-citrico",
+      "name": "Perfume Botánico Roll-On Cítrico",
+      "category": "Fragancias",
+      "description": "Chispeante toque aromaterapéutico energizante. Aplicar en sienes y pulsos para disipar el cansancio y recargar vitalidad.",
+      "image_url": "/productos/perfume-botanico-roll-on-citrico.jpg",
+      "is_available": true
+    },
+    {
+      "id": "difusor-colgante-para-auto-citrico",
+      "name": "Difusor Colgante para Auto Cítrico",
+      "category": "Fragancias",
+      "description": "Aromatizador artesanal en botellita de vidrio con tapón de madera difusora. Aceites cítricos puros para un viaje fresco y placentero.",
+      "image_url": "/productos/difusor-colgante-para-auto-citrico.jpg",
+      "is_available": true
+    },
+    {
+      "id": "difusor-colgante-para-auto-lavanda-andina",
+      "name": "Difusor Colgante para Auto Lavanda Andina",
+      "category": "Fragancias",
+      "description": "Aromatizador para vehículo con aceite esencial de lavanda. Aporta serenidad al conducir y elimina olores encerrados de forma natural.",
+      "image_url": "/productos/difusor-colgante-para-auto-lavanda-andina.jpg",
+      "is_available": true
+    },
+    {
+      "id": "shampoo-neutro-con-hierbas-naturales",
+      "name": "Shampoo Neutro con Hierbas Naturales",
+      "category": "Cuidado Capilar",
+      "description": "Fórmula artesanal enriquecida con Lavanda, Romero, Ruda, Clavo, Jengibre, Ortiga y Naranja. Limpieza profunda, nutre el cuero cabelludo y devuelve el brillo.",
+      "image_url": "/productos/shampoo-neutro-con-hierbas-naturales.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-para-pie-diabetico",
+      "name": "Crema para Pie Diabético",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Preparado con plantas específicas para aliviar la sequedad, grietas y descamación de la piel. Nutre en profundidad y ayuda a activar la microcirculación periférica.",
+      "image_url": "/productos/crema-para-pie-diabetico.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-para-drenaje-linfatico",
+      "name": "Crema para Drenaje Linfático",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Fórmula botánica detox que acompaña el sistema linfático. Ayuda a reducir hinchazón, retención de líquidos y pesadez mediante masajes suaves ascendentes.",
+      "image_url": "/productos/crema-para-drenaje-linfatico.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-para-dishidrosis",
+      "name": "Crema para Dishidrosis",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Emulsión calmante y regeneradora formulada para ayudar a controlar la descamación, irritación y picazón en manos y pies. Aplicar suavemente hasta su absorción.",
+      "image_url": "/productos/crema-para-dishidrosis.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-de-hiperico-consuelda-alcanfor-y-cannabis",
+      "name": "Crema de Hipérico, Consuelda, Alcanfor y Cannabis",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Fórmula magistral de cuatro principios activos combinados. Relajante, desinflamante y analgésica profunda para dolores articulares, musculares y contracturas severas.",
+      "image_url": "/productos/crema-de-hiperico-consuelda-alcanfor-y-cannabis.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-de-arnica-y-clavo-de-olor",
+      "name": "Crema de Árnica y Clavo de Olor",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Pomada de potente acción analgésica y antiinflamatoria. Calma dolores musculares y articulares, relaja zonas sobrecargadas y acompaña la recuperación de golpes y torceduras.",
+      "image_url": "/productos/crema-de-arnica-y-clavo-de-olor.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-de-lavanda",
+      "name": "Crema de Lavanda",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Crema artesanal de lavanda andina para masajes terapéuticos. Relaja la tensión corporal, suaviza y calma la piel sensible y favorece el descanso.",
+      "image_url": "/productos/crema-de-lavanda.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-hidratante-nutritiva-humectante",
+      "name": "Crema Hidratante Nutritiva Humectante",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Emulsión natural de uso diurno, nocturno y post-solar. Aporta hidratación duradera, elasticidad y nutrición suave para todo tipo de pieles.",
+      "image_url": "/productos/crema-hidratante-nutritiva-humectante.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-de-jarilla",
+      "name": "Crema de Jarilla",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Elaborada con jarilla nativa de la estepa andina. Acción antiinflamatoria, antifúngica y descongestiva para masajes articulares y cuidado dérmico.",
+      "image_url": "/productos/crema-de-jarilla.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-para-tatuajes",
+      "name": "Crema para Tatuajes",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Bálsamo natural cicatrizante y protector especialmente formulado para hidratar, calmar y favorecer la correcta regeneración de la piel recién tatuada.",
+      "image_url": "/productos/crema-para-tatuajes.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-bebible-de-gordolobo",
+      "name": "Aceite Bebible de Gordolobo",
+      "category": "Aceites Terapéuticos",
+      "description": "Macerado puro de gordolobo patagónico. Tradicionalmente utilizado como balsámico y expectorante natural para suavizar las vías respiratorias y calmar la tos.",
+      "image_url": "/productos/aceite-bebible-de-gordolobo.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-para-masajes-arnica",
+      "name": "Aceite para Masajes de Árnica",
+      "category": "Aceites Terapéuticos",
+      "description": "Óleo herbal antiinflamatorio ideal para masajes deportivos y terapéuticos. Ayuda a aliviar golpes, hematomas, sobrecargas musculares y torceduras.",
+      "image_url": "/productos/aceite-para-masajes-arnica.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-de-jarilla",
+      "name": "Aceite de Jarilla",
+      "category": "Aceites Terapéuticos",
+      "description": "Extracto oleoso de jarilla patagónica con propiedades antiinflamatorias y antioxidantes. Recomendado para fricciones en dolores reumáticos, musculares y cuidado de la piel.",
+      "image_url": "/productos/aceite-de-jarilla.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-bebible-para-higado-graso",
+      "name": "Aceite Bebible para Hígado Graso",
+      "category": "Aceites Terapéuticos",
+      "description": "Sinergia botánica hepatoprotectora y depurativa. Acompaña la función hepática y biliar, favoreciendo la desintoxicación y la digestión de grasas de forma natural.",
+      "image_url": "/productos/aceite-bebible-para-higado-graso.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-bebible-para-tiroides",
+      "name": "Aceite Bebible para Tiroides",
+      "category": "Aceites Terapéuticos",
+      "description": "Fitopreparado natural en gotero formulado con hierbas seleccionadas como acompañamiento equilibrador para el bienestar endocrino y metabólico.",
+      "image_url": "/productos/aceite-bebible-para-tiroides.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-de-lavanda",
+      "name": "Aceite de Lavanda",
+      "category": "Aceites Terapéuticos",
+      "description": "Maceración pura de flores de lavanda cordillerana. Calmante, armonizador y suavizante; ideal para masajes relajantes, descanso nocturno y alivio de tensiones.",
+      "image_url": "/productos/aceite-de-lavanda.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-bebible-de-romero",
+      "name": "Aceite Bebible de Romero",
+      "category": "Aceites Terapéuticos",
+      "description": "Extracto oleoso estimulante, antioxidante y digestivo. Aporta vitalidad, favorece la circulación, la concentración mental y el bienestar digestivo.",
+      "image_url": "/productos/aceite-bebible-de-romero.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-de-hiperico-consuelda-y-alcanfor",
+      "name": "Aceite de Hipérico, Consuelda y Alcanfor",
+      "category": "Aceites Terapéuticos",
+      "description": "Combinación sinérgica regeneradora y descontracturante para masajes localizados. Alivia tensiones musculares, golpes, esguinces y dolores articulares.",
+      "image_url": "/productos/aceite-de-hiperico-consuelda-y-alcanfor.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-bebible-de-hinojo-y-ortiga",
+      "name": "Aceite Bebible de Hinojo y Ortiga",
+      "category": "Aceites Terapéuticos",
+      "description": "Fórmula dual digestiva y remineralizante. Une la acción carminativa del hinojo con el poder depurativo y vigorizante de la ortiga silvestre.",
+      "image_url": "/productos/aceite-bebible-de-hinojo-y-ortiga.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-de-clavo-de-olor",
+      "name": "Aceite de Clavo de Olor (Masajes o Bebible)",
+      "category": "Aceites Terapéuticos",
+      "description": "Óleo concentrado rico en eugenol natural de gran poder analgésico y antiséptico. Apto tanto para masajes descontracturantes como para uso interno en gotas.",
+      "image_url": "/productos/aceite-de-clavo-de-olor.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-para-estrias",
+      "name": "Aceite para Estrías",
+      "category": "Aceites Terapéuticos",
+      "description": "Mezcla nutritiva de aceites vegetales puros ricos en ácidos grasos esenciales. Mejora la elasticidad cutánea, previene y ayuda a atenuar estrías y marcas.",
+      "image_url": "/productos/aceite-para-estrias.jpg",
+      "is_available": true
+    },
+    {
+      "id": "aceite-para-masajes-cannabis",
+      "name": "Aceite para Masajes de Cannabis",
+      "category": "Aceites Terapéuticos",
+      "description": "Presentación corporal para masajes descontracturantes y relajantes. Alivia tensiones musculares profundas, rigidez lumbar y molestias articulares.",
+      "image_url": "/productos/aceite-para-masajes-cannabis.jpg",
+      "is_available": true
+    },
+    {
+      "id": "tintura-madre-de-espino-amarillo",
+      "name": "Tintura Madre de Espino Amarillo",
+      "category": "Tinturas Madre",
+      "description": "Extracto hidroalcohólico regenerador y antioxidante rico en vitaminas y ácidos grasos. Nutre el organismo, fortalece defensas y acompaña el cuidado de piel y mucosas.",
+      "image_url": "/productos/tintura-madre-de-espino-amarillo.jpg",
+      "is_available": true
+    },
+    {
+      "id": "tintura-madre-de-lupulo",
+      "name": "Tintura Madre de Lúpulo",
+      "category": "Tinturas Madre",
+      "description": "Extracto natural de flores de lúpulo de la Comarca Andina. Reconocido por su efecto relajante frente al estrés, la ansiedad y el insomnio.",
+      "image_url": "/productos/tintura-madre-de-lupulo.jpg",
+      "is_available": true
+    },
+    {
+      "id": "mascara-capilar-bb",
+      "name": "Máscara Capilar B&B",
+      "category": "Cuidado Capilar",
+      "description": "Tratamiento intensivo natural de nutrición y reparación capilar. Devuelve suavidad, brillo y vitalidad al cabello seco, dañado o expuesto al clima patagónico.",
+      "image_url": "/productos/mascara-capilar-bb.jpg",
+      "is_available": true
+    },
+    {
+      "id": "crema-de-cannabis-y-clavo-de-olor",
+      "name": "Crema de Cannabis y Clavo de Olor",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Pomada analgésica y desinflamante de doble acción. Combina el poder calmante del cannabis con el eugenol natural del clavo de olor para dolores musculares y articulares.",
+      "image_url": "/productos/crema-de-cannabis-y-clavo-de-olor.jpg",
+      "is_available": true
+    },
+    {
+      "id": "balsamo-labial-roll-on",
+      "name": "Bálsamo Labial Roll-On",
+      "category": "Cremas Corporales y Bálsamos",
+      "description": "Bálsamo oleoso natural con práctico aplicador a bolilla en frasco ámbar. Hidrata, nutre y protege los labios del viento y la sequedad patagónica.",
+      "image_url": "/productos/balsamo-labial-roll-on.jpg",
+      "is_available": true
+    },
+    {
+      "id": "bruma-aurica-apertura-de-caminos",
+      "name": "Bruma Áurica Apertura de Caminos",
+      "category": "Fragancias",
+      "description": "Elixir aromaterapéutico artesanal diseñado para renovar la energía, destrabar bloqueos y acompañar nuevos comienzos y proyectos en el hogar o espacio personal.",
+      "image_url": "/productos/bruma-aurica-apertura-de-caminos.jpg",
+      "is_available": true
+    },
+    {
+      "id": "bruma-aurica-limpieza-energetica",
+      "name": "Bruma Áurica Limpieza Energética",
+      "category": "Fragancias",
+      "description": "Bruma purificadora elaborada con esencias botánicas patagónicas para limpiar y refrescar ambientes cargados, consultorios, hogares y el campo áurico.",
+      "image_url": "/productos/bruma-aurica-limpieza-energetica.jpg",
+      "is_available": true
+    },
+    {
+      "id": "bruma-aurica-armonizante-fisico-y-espiritual",
+      "name": "Bruma Áurica Armonizante Físico y Espiritual",
+      "category": "Fragancias",
+      "description": "Sinergia botánica equilibradora para vaporizar en el cuerpo y el ambiente. Acompaña momentos de meditación, descanso y reconexión interior.",
+      "image_url": "/productos/bruma-aurica-armonizante-fisico-y-espiritual.jpg",
+      "is_available": true
+    },
+    {
+      "id": "bruma-aurica-iluminacion-aurica",
+      "name": "Bruma Áurica Iluminación Áurica",
+      "category": "Fragancias",
+      "description": "Bruma sutil de alta vibración botánica. Aporta claridad, serenidad y luminosidad energética para comenzar el día o armonizar tus espacios.",
+      "image_url": "/productos/bruma-aurica-iluminacion-aurica.jpg",
+      "is_available": true
+    },
+    {
+      "id": "bruma-aurica-amor-propio",
+      "name": "Bruma Áurica Amor / Amor Propio",
+      "category": "Fragancias",
+      "description": "Elixir floral artesanal que abraza y suaviza el plano afectivo. Ideal para cultivar el autocuidado, la calma emocional y una atmósfera cálida.",
+      "image_url": "/productos/bruma-aurica-amor-propio.jpg",
+      "is_available": true
+    },
+    {
+      "id": "bruma-aurica-claridad-mental",
+      "name": "Bruma Áurica Claridad Mental",
+      "category": "Fragancias",
+      "description": "Bruma refrescante y despejante pensada para acompañar jornadas de estudio, trabajo o toma de decisiones, aliviando el cansancio mental.",
+      "image_url": "/productos/bruma-aurica-claridad-mental.jpg",
+      "is_available": true
+    },
+    {
+      "id": "bruma-aurica-prosperidad-y-realizacion",
+      "name": "Bruma Áurica Prosperidad y Realización",
+      "category": "Fragancias",
+      "description": "Mezcla aromaterapéutica artesanal orientada a potenciar la abundancia, el enfoque y el bienestar en locales comerciales, escritorios y hogares.",
+      "image_url": "/productos/bruma-aurica-prosperidad-y-realizacion.jpg",
+      "is_available": true
+    },
+    {
+      "id": "perfume-spray-bolsillo-maderas",
+      "name": "Perfume Botánico Spray Maderas (Sándalo)",
+      "category": "Fragancias",
+      "description": "Perfume de bolsillo en frasco de vidrio con atomizador y tapa dorada. Fragancia de Sándalo (etiquetada como Maderas) con notas cálidas, profundas y envolventes.",
+      "image_url": "/productos/perfume-spray-bolsillo-maderas.jpg",
+      "is_available": true
+    },
+    {
+      "id": "perfume-spray-bolsillo-rosa",
+      "name": "Perfume Botánico Spray Rosa",
+      "category": "Fragancias",
+      "description": "Perfume de bolsillo en frasco de vidrio con atomizador y tapa dorada. Delicadas notas románticas de rosa andina ideales para llevar en la cartera.",
+      "image_url": "/productos/perfume-spray-bolsillo-rosa.jpg",
+      "is_available": true
+    },
+    {
+      "id": "perfume-spray-bolsillo-lavanda",
+      "name": "Perfume Botánico Spray Lavanda",
+      "category": "Fragancias",
+      "description": "Perfume de bolsillo en frasco de vidrio con atomizador y tapa dorada. Aroma puro y sereno de lavanda cordillerana para refrescar y relajar durante el día.",
+      "image_url": "/productos/perfume-spray-bolsillo-lavanda.jpg",
+      "is_available": true
+    },
+    {
+      "id": "perfume-spray-bolsillo-citrico",
+      "name": "Perfume Botánico Spray Cítrico",
+      "category": "Fragancias",
+      "description": "Perfume de bolsillo en frasco de vidrio con atomizador y tapa dorada. Chispeantes notas cítricas revitalizantes y frescas para usar en cualquier momento.",
+      "image_url": "/productos/perfume-spray-bolsillo-citrico.jpg",
+      "is_available": true
+    },
+    {
+      "id": "perfume-spray-bolsillo-jazmin",
+      "name": "Perfume Botánico Spray Jazmín",
+      "category": "Fragancias",
+      "description": "Perfume de bolsillo en frasco de vidrio con atomizador y tapa dorada. Fragancia floral intensa y luminosa de jazmín blanco en formato práctico.",
+      "image_url": "/productos/perfume-spray-bolsillo-jazmin.jpg",
+      "is_available": true
+    },
+    {
+      "id": "perfume-botanico-roll-on-lavanda",
+      "name": "Perfume Botánico Roll-On Lavanda",
+      "category": "Fragancias",
+      "description": "Perfume oleoso concentrado con aplicador a bolilla en frasco ámbar. Aroma relajante de lavanda andina ideal para aplicar en muñecas, cuello y sienes.",
+      "image_url": "/productos/perfume-botanico-roll-on-lavanda.jpg",
+      "is_available": true
+    },
+    {
+      "id": "perfume-botanico-roll-on-maderas",
+      "name": "Perfume Botánico Roll-On Maderas (Sándalo)",
+      "category": "Fragancias",
+      "description": "Perfume oleoso concentrado con aplicador a bolilla. Fragancia de Sándalo (etiquetada como Maderas) de notas amaderadas cálidas y persistentes.",
+      "image_url": "/productos/perfume-botanico-roll-on-maderas.jpg",
+      "is_available": true
+    },
+    {
+      "id": "difusor-colgante-para-auto-maderas",
+      "name": "Difusor Colgante para Auto Maderas (Sándalo)",
+      "category": "Fragancias",
+      "description": "Aromatizador artesanal en botellita de vidrio con tapón de madera difusora. Fragancia de Sándalo (etiquetada como Maderas) para un ambiente cálido y armonioso en el vehículo.",
+      "image_url": "/productos/difusor-colgante-para-auto-maderas.jpg",
+      "is_available": true
+    },
+    {
+      "id": "difusor-colgante-para-auto-jazmin",
+      "name": "Difusor Colgante para Auto Jazmín",
+      "category": "Fragancias",
+      "description": "Aromatizador artesanal colgante con tapón de madera difusora y esencia floral de jazmín. Perfuma suavemente el interior del auto de forma natural.",
+      "image_url": "/productos/difusor-colgante-para-auto-jazmin.jpg",
+      "is_available": true
+    },
+    {
+      "id": "difusor-colgante-para-auto-rosa",
+      "name": "Difusor Colgante para Auto Rosa",
+      "category": "Fragancias",
+      "description": "Aromatizador artesanal colgante con tapón de madera difusora y delicada esencia de rosas. Acompaña tus viajes con un perfume floral suave y duradero.",
+      "image_url": "/productos/difusor-colgante-para-auto-rosa.jpg",
+      "is_available": true
+    }
+  ]
+}

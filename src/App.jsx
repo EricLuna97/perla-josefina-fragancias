@@ -1,21 +1,18 @@
 import { useState, useEffect, useRef } from 'react';
-import { supabase, isSupabaseConfigured } from './lib/supabase';
 import { STORE_CONFIG } from './config';
-import { MessageCircle, Search, Loader2, RotateCcw, AlertCircle, ArrowUp } from 'lucide-react';
+import { MessageCircle, Search, ArrowUp } from 'lucide-react';
 import Hero from './components/Hero';
 import ProductDetailModal from './components/ProductDetailModal';
-import { FALLBACK_PRODUCTS, FALLBACK_CATEGORIES } from './data/fallbackProducts';
+import catalogData from './data/catalog.json';
 import { getVersionedImageUrl } from './lib/imageUrl';
 
+const CATALOG_CATEGORIES = [...catalogData.categories].sort((a, b) => a.order - b.order);
+const CATALOG_PRODUCTS = catalogData.products.filter((p) => p.is_available !== false);
+
 export default function App() {
-  const [categories, setCategories] = useState([]);
-  const [products, setProducts] = useState([]);
   const [activeCategory, setActiveCategory] = useState('Todos');
   const [searchTerm, setSearchTerm] = useState('');
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState(null);
   const [selectedProduct, setSelectedProduct] = useState(null);
-  const [reloadKey, setReloadKey] = useState(0);
   const [showScrollTop, setShowScrollTop] = useState(false);
 
   const catalogSectionRef = useRef(null);
@@ -41,71 +38,7 @@ export default function App() {
     });
   };
 
-  // 1. Cargar categorías y productos desde Supabase (con respaldo resiliente del catálogo completo)
-  useEffect(() => {
-    let isCancelled = false;
-
-    async function loadCatalog() {
-      try {
-        if (!isSupabaseConfigured) {
-          console.warn('Supabase no está configurado con credenciales válidas en .env');
-        }
-
-        const { data: catData, error: catError } = await supabase
-          .from('categories')
-          .select('*')
-          .order('order', { ascending: true });
-
-        const { data: prodData, error: prodError } = await supabase
-          .from('products')
-          .select('*, categories(name)')
-          .eq('is_available', true)
-          .order('created_at', { ascending: false });
-
-        let finalCategories = catData && catData.length > 0 ? catData : FALLBACK_CATEGORIES;
-        let finalProducts = prodData && prodData.length > 0 ? prodData : FALLBACK_PRODUCTS;
-
-        // Si los productos en Supabase son solo los 12 iniciales sin foto,
-        // garantizamos mostrar el catálogo completo de 104 productos con sus fotos de estudio
-        if (finalProducts.length <= 12 && finalProducts.every((p) => !p.image_url)) {
-          finalProducts = FALLBACK_PRODUCTS;
-        }
-
-        if (!isCancelled) {
-          setCategories(finalCategories);
-          setProducts(finalProducts);
-          setError(null);
-        }
-      } catch (err) {
-        if (!isCancelled) {
-          console.error('Nota de conexión Supabase:', err.message || err);
-          // Modo resiliente: ante cualquier micro-corte o pausa de Supabase, el catálogo completo sigue visible
-          setCategories(FALLBACK_CATEGORIES);
-          setProducts(FALLBACK_PRODUCTS);
-          setError(null);
-        }
-      } finally {
-        if (!isCancelled) {
-          setLoading(false);
-        }
-      }
-    }
-
-    loadCatalog();
-
-    return () => {
-      isCancelled = true;
-    };
-  }, [reloadKey]);
-
-  // Manejador del botón Reintentar (evento de usuario)
-  const handleRetry = () => {
-    setLoading(true);
-    setError(null);
-    setReloadKey((prev) => prev + 1);
-  };
-
-  // 2. Scroll suave hacia el inicio de la grilla si el usuario está scrolleando abajo
+  // 1. Scroll suave hacia el inicio de la grilla si el usuario está scrolleando abajo
   const scrollToCatalog = () => {
     if (catalogSectionRef.current) {
       const rect = catalogSectionRef.current.getBoundingClientRect();
@@ -141,9 +74,9 @@ export default function App() {
     '¡Hola Josefina! Estuve viendo el catálogo de preparados naturales y quería hacerte una consulta.'
   )}`;
 
-  // 4. Filtrado de productos (Categoría + Buscador de texto)
-  const filteredProducts = products.filter((item) => {
-    const itemCategoryName = item.categories?.name || 'General';
+  // 3. Filtrado de productos (Categoría + Buscador de texto)
+  const filteredProducts = CATALOG_PRODUCTS.filter((item) => {
+    const itemCategoryName = item.category || item.categories?.name || 'General';
     const matchesCategory = activeCategory === 'Todos' || itemCategoryName === activeCategory;
 
     const query = searchTerm.trim().toLowerCase();
@@ -215,7 +148,7 @@ export default function App() {
               Todos los preparados
             </button>
 
-            {categories.map((cat) => (
+            {CATALOG_CATEGORIES.map((cat) => (
               <button
                 key={cat.id}
                 onClick={() => handleCategoryChange(cat.name)}
@@ -231,52 +164,9 @@ export default function App() {
           </nav>
         </div>
 
-        {/* ESTADO DE CARGA */}
-        {loading && (
-          <div className="flex flex-col items-center justify-center py-24 text-stone-400 gap-3">
-            <Loader2 className="w-6 h-6 animate-spin text-rose-500" />
-            <span className="text-xs text-stone-500">Cargando catálogo natural...</span>
-          </div>
-        )}
-
-        {/* ESTADO DE ERROR AMIGABLE */}
-        {!loading && error && (
-          <div className="max-w-md mx-auto my-12 p-6 sm:p-8 bg-white border border-rose-200 rounded-3xl text-center shadow-xs">
-            <div className="w-12 h-12 mx-auto mb-4 rounded-full bg-rose-50 border border-rose-100 flex items-center justify-center text-rose-500">
-              <AlertCircle className="w-6 h-6" />
-            </div>
-            <h3 className="font-serif text-lg font-medium text-stone-900 mb-2">
-              No pudimos cargar el catálogo
-            </h3>
-            <p className="text-xs sm:text-sm text-stone-500 mb-6 leading-relaxed">
-              {error}
-            </p>
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
-              <button
-                type="button"
-                onClick={handleRetry}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-rose-500 hover:bg-rose-600 text-white text-xs font-medium transition-all shadow-xs cursor-pointer"
-              >
-                <RotateCcw className="w-3.5 h-3.5" />
-                <span>Reintentar conexión</span>
-              </button>
-              <a
-                href={generalWhatsAppUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-rose-500 hover:bg-rose-600 text-white text-xs font-medium transition-all shadow-xs"
-              >
-                <MessageCircle className="w-3.5 h-3.5" />
-                <span>Consultar por WhatsApp</span>
-              </a>
-            </div>
-          </div>
-        )}
-
         {/* GRILLA DE PRODUCTOS */}
-        {!loading && !error && (
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-6">
-            {filteredProducts.map((prod) => (
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-6">
+          {filteredProducts.map((prod) => (
               <article
                 key={prod.id}
                 onClick={() => setSelectedProduct(prod)}
@@ -308,7 +198,7 @@ export default function App() {
                   )}
 
                   <span className="absolute top-2 left-2 bg-white/95 backdrop-blur-xs text-rose-700 text-[10px] font-medium px-2 py-0.5 rounded-full border border-rose-200/80 shadow-xs">
-                    {prod.categories?.name || 'Fitopreparado'}
+                    {prod.category || prod.categories?.name || 'Fitopreparado'}
                   </span>
                 </div>
 
@@ -337,12 +227,11 @@ export default function App() {
                   </a>
                 </div>
               </article>
-            ))}
-          </div>
-        )}
+          ))}
+        </div>
 
         {/* SIN RESULTADOS */}
-        {!loading && !error && filteredProducts.length === 0 && (
+        {filteredProducts.length === 0 && (
           <div className="text-center py-20 text-stone-400 text-xs sm:text-sm max-w-sm mx-auto">
             <span className="text-2xl block mb-2 opacity-50">🪷</span>
             No se encontraron preparados ni variedades con ese criterio.

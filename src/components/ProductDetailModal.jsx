@@ -26,7 +26,7 @@ export default function ProductDetailModal({ product, onClose, whatsappNumber })
 
   if (!product) return null;
 
-  const categoryName = product.categories?.name || 'Fitopreparado';
+  const categoryName = product.category || product.categories?.name || 'Fitopreparado';
 
   const whatsappMessage = `¡Hola Josefina! Estuve viendo el catálogo web y quisiera consultar por el preparado: *${product.name}*. ¿Podrías brindarme más información sobre su disponibilidad y modo de uso?`;
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
